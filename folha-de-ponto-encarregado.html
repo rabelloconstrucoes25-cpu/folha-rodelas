@@ -1,0 +1,1900 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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" />
+<link rel="manifest" href="data:application/octet-stream;base64,ewogICJuYW1lIjogIkZvbGhhIFJvZGVsYXMiLAogICJzaG9ydF9uYW1lIjogIkZvbGhhIFJvZGVsYXMiLAogICJkZXNjcmlwdGlvbiI6ICJGb2xoYSBkZSBwb250byBkYSBPYnJhIFJvZGVsYXM6IGRpw6FyaWEsIHByb2R1w6fDo28gZSBvdXRyb3MsIGNvbSBmb3RvIGNhcmltYmFkYSBkZSBsb2NhbCwgZGF0YSBlIGhvcmEuIiwKICAibGFuZyI6ICJwdC1CUiIsCiAgImlkIjogIi4uL2luZGV4Lmh0bWwiLAogICJzdGFydF91cmwiOiAiLi4vaW5kZXguaHRtbCIsCiAgInNjb3BlIjogIi4uLyIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0IiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjMGIyYTRhIiwKICAidGhlbWVfY29sb3IiOiAiIzBiMmE0YSIsCiAgImljb25zIjogWwogICAgeyAic3JjIjogImljb24tMTkyLnBuZyIsICJzaXplcyI6ICIxOTJ4MTkyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IiB9LAogICAgeyAic3JjIjogImljb24tNTEyLnBuZyIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IiB9LAogICAgeyAic3JjIjogImljb24tNTEyLnBuZyIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAibWFza2FibGUiIH0KICBdCn0K" />
+<meta name="theme-color" content="#0b2a4a" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Folha Rodelas" />
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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" />
+<title>Folha Rodelas — Folha de Ponto</title>
+<style>
+  :root{
+    --bg:#edf1f6; --card:#ffffff; --ink:#101c2c; --muted:#4b5b70;
+    --line:#c9d5e2; --primary:#c2410c; --primary-dark:#9a3412;
+    --send:#128c4a; --send-dark:#0b6e39; --accent:#f97316;
+    --header:#0b2a4a; --soft:#ffefe3; --soft-blue:#e1ecf7; --blue:#12406e;
+    --success:#0b6e39; --success-soft:#e2f2e7; --danger:#b3261e; --danger-soft:#fdecea;
+    --shadow:0 2px 10px rgba(11,42,74,.08); --radius:20px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0a1322; --card:#152238; --ink:#f2f6fb; --muted:#aebdd1;
+      --line:#2b3d57; --primary:#e8590c; --primary-dark:#c2410c;
+      --header:#071c33; --soft:#38220f; --soft-blue:#1b3350; --blue:#9cc3ec;
+      --success:#7fd6a4; --success-soft:#173527; --danger:#ffb4ab; --danger-soft:#3a1d1b;
+      --shadow:0 2px 10px rgba(0,0,0,.35); }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  button,input,label{font:inherit;touch-action:manipulation}
+  button{cursor:pointer}
+  button:focus-visible,input:focus-visible,label:focus-visible{outline:4px solid var(--accent);outline-offset:2px}
+
+  .wrap{max-width:580px;margin:0 auto;padding:0 16px 40px}
+
+  .top{
+    background:var(--header); color:#fff; margin:0 -16px; padding:22px 20px 20px;
+    border-bottom:6px solid var(--accent);
+  }
+  .top .obra{font-weight:900;font-size:30px;line-height:1.05;letter-spacing:-.01em}
+  .top .quando{margin-top:8px;font-size:18px;font-weight:600;color:#bcd3ea;min-height:24px}
+  .top .quando::first-letter{text-transform:uppercase}
+  .top .local{display:inline-flex;align-items:center;gap:7px;margin-top:12px;background:rgba(255,255,255,.14);
+    padding:7px 13px;border-radius:999px;font-size:16px;font-weight:700}
+  .top .local svg{flex:none}
+
+  .progress{display:flex;align-items:center;gap:12px;margin:20px 2px 6px}
+  .progress .track{flex:1;height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+  .progress .fill{height:100%;background:var(--accent);border-radius:99px}
+  .progress .txt{font-size:16px;font-weight:800;color:var(--muted);white-space:nowrap}
+
+  h1{font-weight:900;font-size:34px;line-height:1.12;margin:14px 0 6px;letter-spacing:-.01em}
+  .sub{font-size:19px;line-height:1.45;color:var(--muted);margin:0 0 20px;font-weight:600}
+
+  .aviso-navegador{background:#fff4e0;color:#7a3b00;border:3px solid var(--accent);
+    border-radius:var(--radius);padding:18px;font-size:19px;font-weight:800;line-height:1.45;margin:16px 0}
+  @media (prefers-color-scheme:dark){.aviso-navegador{background:#38220f;color:#ffd9b3}}
+
+  .stack{display:grid;gap:14px}
+  .big{
+    display:flex;align-items:center;gap:16px;width:100%;text-align:left;
+    background:var(--card);color:var(--ink);border:2px solid var(--line);
+    border-radius:var(--radius);padding:20px;min-height:84px;box-shadow:var(--shadow);
+    font-size:24px;font-weight:800;line-height:1.2;
+  }
+  .big small{display:block;font-size:17px;font-weight:600;color:var(--muted);margin-top:4px}
+  .big:active{transform:scale(.99);border-color:var(--primary)}
+  .big .ico{flex:none;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--soft);color:var(--primary-dark)}
+  .big .arrow{margin-left:auto;flex:none;color:var(--muted)}
+  @media (prefers-color-scheme:dark){.big .ico{color:#ffb37a}}
+  #btn-producao .ico,#btn-outros .ico{background:var(--soft-blue);color:var(--blue)}
+  #btn-veio .ico{background:var(--success-soft);color:var(--success)}
+  #btn-faltou .ico{background:var(--danger-soft);color:var(--danger)}
+  #btn-criar{border-color:var(--blue);background:var(--soft-blue)}
+  #btn-criar .ico{background:var(--header);color:#fff}
+
+  .name-btn{min-height:76px;font-size:26px;padding:16px 20px}
+  .name-btn .meta,.person-row .pmeta{display:block;font-size:16px;font-weight:700;color:var(--muted);margin-top:3px}
+  .name-btn .done{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:6px;
+    font-size:15px;font-weight:800;color:var(--success);background:var(--success-soft);
+    border-radius:999px;padding:6px 12px}
+
+  .field-label{display:block;font-size:18px;font-weight:800;margin:20px 2px 10px}
+  .text-input,.name-input{width:100%;background:var(--card);color:var(--ink);border:3px solid var(--line);
+    border-radius:var(--radius);font-weight:700;padding:18px;min-height:72px}
+  .text-input{font-size:24px}
+  .name-input{font-size:30px;font-weight:800;padding:20px;min-height:84px}
+  .text-input:focus,.name-input:focus{border-color:var(--primary);outline:none}
+
+  .person-row{display:flex;align-items:center;gap:12px;background:var(--card);border:2px solid var(--line);
+    border-radius:var(--radius);padding:14px 16px 14px 20px;min-height:76px;box-shadow:var(--shadow)}
+  .person-row .pname{font-size:24px;font-weight:800;flex:1;min-width:0;overflow-wrap:anywhere}
+  .trash-btn{flex:none;display:inline-flex;align-items:center;gap:7px;background:var(--danger-soft);
+    color:var(--danger);border:2px solid var(--danger);border-radius:14px;padding:12px 14px;
+    min-height:56px;font-size:17px;font-weight:900}
+  .danger-btn{background:var(--danger);color:#fff;box-shadow:none}
+  @media (prefers-color-scheme:dark){.danger-btn{color:#2a0f0d}}
+  .empty-box{background:var(--card);border:2px dashed var(--line);border-radius:var(--radius);
+    padding:22px;font-size:19px;font-weight:700;color:var(--muted);text-align:center;line-height:1.45}
+
+  .primary{
+    display:flex;align-items:center;justify-content:center;gap:12px;width:100%;
+    background:var(--primary);color:#fff;border:0;box-shadow:0 4px 14px rgba(194,65,12,.28);border-radius:var(--radius);
+    padding:20px;min-height:76px;font-size:24px;font-weight:900;line-height:1.15;text-decoration:none;text-align:center;
+  }
+  .primary:active{background:var(--primary-dark)}
+  .primary[disabled]{opacity:.45;cursor:not-allowed}
+  .send-btn{background:var(--send);font-size:27px;box-shadow:0 4px 14px rgba(18,140,74,.30)}
+  .send-btn:active{background:var(--send-dark)}
+  .secondary{
+    display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
+    background:var(--card);color:var(--ink);border:2px solid var(--line);
+    border-radius:var(--radius);padding:17px;min-height:64px;font-size:20px;font-weight:800;text-decoration:none;text-align:center;
+  }
+  .back{
+    display:inline-flex;align-items:center;gap:8px;background:none;border:0;color:var(--muted);
+    font-size:18px;font-weight:800;padding:12px 8px 12px 0;min-height:48px;
+  }
+  .link-btn{background:none;border:0;color:var(--muted);font-size:17px;font-weight:700;
+    text-decoration:underline;text-underline-offset:3px;padding:14px;min-height:52px;width:100%}
+
+  .measure{display:flex;align-items:stretch;gap:12px}
+  .measure input{
+    flex:1;min-width:0;background:var(--card);color:var(--ink);
+    border:3px solid var(--line);border-radius:var(--radius);
+    font-size:44px;font-weight:900;text-align:center;padding:16px 8px;min-height:96px;
+  }
+  .measure input:focus{border-color:var(--primary);outline:none}
+  .measure .unit{flex:none;display:grid;place-items:center;background:var(--header);color:#fff;
+    border-radius:var(--radius);padding:0 22px;font-size:26px;font-weight:900}
+  .hint{font-size:17px;color:var(--muted);font-weight:600;margin:12px 2px 0;line-height:1.45}
+  .erro{display:none;margin-top:14px;background:var(--danger-soft);color:var(--danger);
+    border:2px solid #f0b8b3;border-radius:14px;padding:14px 16px;font-size:18px;font-weight:700}
+  @media (prefers-color-scheme:dark){.erro{border-color:#6b3531}}
+  .erro.show{display:block}
+
+  .photo-box{background:var(--card);border:3px dashed var(--line);border-radius:var(--radius);
+    padding:26px 20px;text-align:center}
+  .photo-box .cam{width:76px;height:76px;margin:0 auto 14px;border-radius:22px;background:var(--soft);
+    color:var(--primary-dark);display:grid;place-items:center}
+  @media (prefers-color-scheme:dark){.photo-box .cam{color:#ffb37a}}
+  .photo-box p{margin:0;font-size:19px;font-weight:700;line-height:1.4}
+  .photo-box p span{display:block;color:var(--muted);font-size:16px;font-weight:600;margin-top:5px}
+  .photo-preview{width:100%;border-radius:var(--radius);display:block;max-height:420px;object-fit:cover;border:2px solid var(--line)}
+  .gps-status{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;background:var(--soft-blue);color:var(--blue);
+    border:2px solid var(--blue);border-radius:var(--radius);padding:15px 17px;
+    font-size:18px;font-weight:800;line-height:1.4;margin-bottom:16px}
+  .gps-status svg{flex:none;margin-top:2px}
+  .gps-status.ok{background:var(--success-soft);color:var(--success);border-color:var(--success)}
+  .gps-status.erro-gps{background:var(--danger-soft);color:var(--danger);border-color:var(--danger)}
+  .gps-status .gps-txt{flex:1 1 240px;min-width:0;overflow-wrap:break-word}
+  .gps-retry{flex:none;margin-left:auto;background:var(--card);color:inherit;border:2px solid currentColor;
+    border-radius:12px;padding:10px 13px;min-height:52px;font-size:16px;font-weight:900}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  .resumo{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:8px 20px;margin-bottom:16px;box-shadow:var(--shadow)}
+  .resumo .row{display:flex;justify-content:space-between;gap:18px;padding:15px 0;border-bottom:1px solid var(--line);font-size:19px}
+  .resumo .row:last-child{border-bottom:0}
+  .resumo .k{color:var(--muted);font-weight:700;flex:none}
+  .resumo .v{font-weight:900;text-align:right;overflow-wrap:anywhere}
+
+  .ok-box{display:flex;gap:13px;align-items:flex-start;background:var(--success-soft);color:var(--success);
+    border:2px solid var(--success);border-radius:var(--radius);padding:17px 18px;
+    font-size:20px;font-weight:800;line-height:1.4;margin-bottom:16px}
+  .ok-box svg{flex:none;margin-top:2px}
+
+  .feitos{margin-top:28px}
+  .feitos h2{font-size:21px;font-weight:900;margin:0 0 12px}
+  .feitos ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  .feitos li{display:flex;align-items:center;gap:11px;background:var(--card);border:2px solid var(--line);
+    border-radius:14px;padding:13px 16px;font-size:18px;font-weight:700}
+  .feitos li .check{flex:none;width:30px;height:30px;border-radius:50%;background:var(--send);color:#fff;display:grid;place-items:center}
+  .feitos li small{margin-left:auto;color:var(--muted);font-weight:700;font-size:15px;text-align:right}
+
+  .toast{position:fixed;left:16px;right:16px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    max-width:548px;margin:0 auto;background:var(--ink);color:var(--bg);border-radius:16px;
+    padding:17px 20px;font-size:18px;font-weight:800;text-align:center;
+    opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .2s,transform .2s;z-index:20}
+  .toast.show{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.toast{transition:none}}
+
+  .instalar-topo{display:flex;align-items:center;gap:16px;margin:6px 0 20px}
+  .instalar-topo img{width:84px;height:84px;border-radius:20px;flex:none;box-shadow:var(--shadow)}
+  .instalar-topo .nome-app{font-size:26px;font-weight:900;line-height:1.15}
+  .instalar-topo .nome-app small{display:block;font-size:17px;font-weight:600;color:var(--muted);margin-top:4px}
+  .passos-instalar{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);
+    padding:18px 20px;margin-bottom:14px;box-shadow:var(--shadow)}
+  .passos-instalar h2{font-size:22px;font-weight:900;margin:0 0 10px}
+  .passos-instalar ol{margin:0;padding-left:26px;font-size:19px;font-weight:600;line-height:1.55}
+  .step{display:none}
+  .step.active{display:block}
+  .mt{margin-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="obra">Folha de Ponto</div>
+    <div class="quando" id="hoje"></div>
+    <span class="local">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      Obra Rodelas
+    </span>
+  </header>
+
+  <noscript>
+    <div class="aviso-navegador">
+      Os botões não funcionam neste visualizador do celular.
+      Toque em compartilhar e abra este arquivo no Safari ou no Chrome.
+      Aí é só tocar em Diária, Produção, Outros ou Criar.
+    </div>
+  </noscript>
+
+  <div class="progress" aria-hidden="true">
+    <div class="track"><div class="fill" id="fill" style="width:20%"></div></div>
+    <div class="txt" id="passoTxt">Passo 1 de 5</div>
+  </div>
+
+  <!-- PASSO 1: tipo -->
+  <section class="step active" id="step-tipo">
+    <h1>O que você vai lançar?</h1>
+    <p class="sub">Toque em uma opção. É um passo de cada vez.</p>
+    <div class="stack">
+      <button type="button" class="big" id="btn-presenca" data-action="presenca">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span>
+        <span>Diária — presença<small>Ajudante, carpinteiro, armador… quem veio hoje</small></span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <button type="button" class="big" id="btn-producao" data-action="producao">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-6 7 6v11"/><path d="M9.5 21v-6h5v6"/></svg></span>
+        <span>Produção<small>Pedreiro, carpinteiro, armador… serviço e metragem</small></span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <button type="button" class="big" id="btn-outros" data-action="outros">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span>
+        <span>Outros / Bicos<small>Carro pipa, eletricista, água, acerto da obra</small></span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <button type="button" class="big" id="btn-criar" data-action="criar">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 21a8 8 0 0 1 13.292-6"/><circle cx="10" cy="8" r="5"/><path d="M16 19h6"/><path d="M19 16v6"/></svg></span>
+        <span>Criar<small>Pessoa nova, item em Outros ou excluir quem saiu</small></span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+    <div class="feitos" id="feitosBox" hidden>
+      <h2>Já lançado agora</h2>
+      <ul id="feitosList"></ul>
+    </div>
+    <button type="button" class="secondary mt" id="btn-instalar" data-action="instalar">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+      Salvar na tela inicial — virar aplicativo
+    </button>
+  </section>
+
+  <!-- SALVAR COMO APLICATIVO -->
+  <section class="step" id="step-instalar">
+    <button type="button" class="back" data-action="back" data-target="step-tipo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1>Virar aplicativo</h1>
+    <p class="sub">Salve uma vez na tela inicial do celular. Depois é só tocar no ícone, igual aplicativo — sem abrir conversa nenhuma todo dia.</p>
+    <div class="instalar-topo">
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAT8ElEQVR4nO2de5QcVZ3Hv797q6pf093zyoNkSDY8NAyvYJQcOXBAQNQoHNBDQF3P0XMAH6waYXEBz7IuRz0QRFFB8Jx1FXZdkKCIu4gsosuiUVABiTzWmASSzGTymEfP9PSz7v3tHzUZhpD0q3pmqrrv5/QfefT03Kr69O97761bVZToXwuDoVHEfDfAEG6MQAZfGIEMvjACGXxhBDL4wghk8IURyOALI5DBF0Yggy+MQAZfGIEMvjACGXxhBDL4wghk8IU13w2Yf8jHz3LTWhFW2lcgAiSxBpU1NeyBTex9iG5XldpUIElc1CJbtkjoBY5rC11/JWLNtK9kucqypI5LpdhPLQsr7SiQJB4vW32x4oeOGjpv4dixiUJMamaqK5EIcJm25SJPDKfu3dX750y8w1Zov1CjdlvSKonHS9alffu/ftIri2NFMEGLxgKIABIMoXNl68aX+zZsWRq3VH0ahp/2qkCePZ85eugbq7ZpJSZLtgBE410gsCs0pEV800nbl8VKn968Ii5VExscfNpoGO8l10VLRr5x8rZCWZaU8LrA5NWShl6C2CJmYLLofOpNA9cduytbltKHkaGjXQQioKxFb6T8jRNfUVqAyU/heeOHW8TFon3Dyl2rOidzrhRt059uF4EEcd4VFy4ePbIjX1SiifZ4EKCYHEt9bNk+VwvRNh2hduoDEc5dMMagmqoDCZAA66k/s5768+ERYNbizN7xmNVGQ/p2EUiD4pZemSyQJqpaHoREcRLlAiwbIKgSpINIR2WHiKC1WBYrLY6WBgqOQ9wOVShMAhGRFIIBpeoe6WgGgZ1akktI5Mao7ySx+mJa9hYIi4de1M/8mP/6a0Q6QITDi8HTc9PcyCkSKQWBNGsdnontcAhEREKIQqFYyhdAFE3EpKiv9+YdzeqHhSSyw+Kcz1gXfAl2ZOofjz1DnvFx9cSd6oFrEEkAleZ6eMavqwtmHs9koZSMRhKxKINDoVEIBJJSlEpuIZddsXzp2rPXnPaW409484poxEH9x2nJDz5Q3v9/wo4dOoyERG5MnHWl9YFbAEC7M8QjeeYnIaS6/ypEk4csQgTSWjm28+jdN7uJhYT6qpDS+uWtO3/33Is/++VTm1/eatt2PBZ166+1c0zQZ6ItS05MTHank9df+eGPXvzurnTSz6e5G07XA5vhxA8hEBHcEnUusb/wB8gIwKCZRY6hFYTl3nGBfvlxxNLQbzy0BFawY84Xn0W0p+FGFovlB//7yRtu/d6WbTvTXSnXDbRDgR7GW5bMjE285fhjn3zgm5+77OKudNJVSimltdaaG3hxhX4tSRSz4uQLYUXB6vX2YKqWMIu3fWhGZTo0Kl/UmrWqt5FaKe0qFYnYl55/9qYHb3//2jMzw2OWlM3Yl7NFcCNMSjExMfnWk1f+/J6bezpTrutKKX3uzSrfZSJaeuJh+zckQERLjoMTB1f6JCGIhJdgdWXs1Ju9UUJvV/qBO7/4Qdv64UOPpzpTDYwb5oaAViAiKpXKvd2dP7rrn3s6U65SlmVRfcejIaoOvWd/bE6AJaXWGsDdt167etXKyWxOyoAeqaA2S1AhV7jpHy5ftmSh66o5KuMM3vXsYeOJNZh5YDNKOdCst0cIoTVHHPuOGz9rW1M+BZAgCkREuVzhhP5jPvL+d2qt5+jLxwqRDv3cQyhOQsiDQ8orPET66R9A2MBcHE4phVJqzarj3nvuadmJyWAWoSC2SQrhFoqXvPcsS0qteS6SCwAz7AiP7HQ3fg4gkIRyoRW0gnYBQFjqsa/pLU8ilsIc1gNm/tuLzqWp0/+BI4gCaWbh2KefeiIAau557co9GK0QT+tNd7s/+ATyGUgLQkJICAus1KMb1ENfQDR5qAH8639F8/pJQggiettJb+7sTpfL7hx9l+ohcKMwIiqX3e7uzjcfdSQA0axdxhokKL2IB/6ECmfDtEJHj/7tPeWtm8SqC2n5agibd7+gn3uIdzyDWLrSZDYRlKJENyW6p/7qGyJi5kW9XUcfecQzL2xJxGOVZiLmg8AJBICZo44dj0aqv7WOD9UgQStOxeafVckCrRDv5NGd6uc3QwiAoBXsKOKdVWoPEcoFWnoi7Ci0gmhaR9uSMhGLBvPMRhAjDABzxUm/BiABQKy6CJFE5VkcANAKVgQdvYh3Id6Jjl448Sr2eL9Cu+Kt65rU4te3KGCFZ5qACtR8SIAVLV4pT78ME3thOVXezww9oxNdbTEQpI3sftH/LnHiWrBGned6w0u7bCcAQIC1vOBGOv7dyOyGtN9wvqIhiCAdTI5gwdHyw3ceSK7A9XZniXYSiAgg2FH7ivvFqouQGUI5DyIIq/EXCbglZHZT38n23/0XdfWBuTlehoQgdqJnEW85WKTD+vhG/cRdatO/8p4tKOUavZaLYEeoe5k4+7PyvKunliy2kz1oO4FwwCGCOPMT4ozLeNefePBFLk2CZH0aMZO0afFKOnIVnDiANrQH7SgQDszQaAVh0bLVtGy13w/UamoRfvvRlgJ5CAkwmKuPsCpBINHEKZ/Q0cYCAQCBqD0rR7Mw+87gCyOQwRdGIIMvjEAGXxiBDL4wAhl8YQQy+MIIZPCFEcjgCyOQwRdGIIMvjEAGX7SOQAFddH4ogrpAvhFa52y8twi5WHKZa72R5rwQdawAt65uWkegbL60Y2g0my/Nd0OqEI3YfQtS3an4fDekOYQ+wrw4yBXLL27fk5kszHdzqpMrlF5+dd/IeA4tkWWhF8hj196MUtoO5P0rDkIKEkQ792a05hbIshDs8coQwVU6mysK0eBDd+YYZghBhWI5XywjVH3/QxJ6gQAQBbnTfGgICOCtNhog9AIxQwqR7oi5SjftVh6ziSAoxYl4JBaxEf4rWEM/CvOc6VuYzmQL+WI5+M/JKSm2pFi+uGvqArWgt7cKoRfIw7HkCUctGtg3PpbNA0HtWRAAJKJO38L0VPkJuT1oGYEA2Jb8myO6mLs4oPpMEYqcrZ3WEQiYSgQKdr+iocewBJfQd6JnEorvdhjaWActJZBh7jECGXxhBDL4wghk8IURyOALI5DBF0Yggy9aaiIRoViiFfCJzjppHYF4ao3EfLejzWgdgQjIFcpj2XzQHkdyEKl4NJlo6mNA5pXWEWjnnrHB/eMq8KsSiag3HT9qaU/wV57UQugF8k6g7hub3LFnzLakbYmgLubwIID3jGQd21q+uNOsB5p/iMDMQ8MTUggCAp5fntyOLfeNZZf0Jm0r9PcHboVhvKu5VFZEFHB3ZqKULpZcBLta1kIrCGQJsm0BcIjSQArh2BbCv7oj9AIxg4gWdSfLSoNARN5FGkF9ERFKZdXTmXBsGfS8rYFW6AMBWNTVkSuU9wxPaF/PLZgjejsTRy5MoyVmrUIv0DQrjujqTcfHJrx5oOAemWQi0pWMzXcrmkbrCAQgGY8k460zRxcKWkogRjhGNS2QXNO0lECEIGdXaxL6UZhhfjECGXxhBDL4wghk8IURyOALI5DBF0Yggy9aSqBQnJsMRSNrp6UECsUMbygaWTutMxOtlB4cHh+bKAR8UWIyHlmyIBWxW2TPt8hmlJV+afueiXxRiqDX1Gy+NJzJHbdiYSLqmDXR8493DAb2ZSZyxYht6WCXHwCWJUquenVodOXyhS1wjWHQv69VIYLSPDqet6QMvj0MLmslJeXzrnKZCK5WwW92BUIvEABmDni/x0Oztkh2OklH2JlSdm92DIAlpCBSYVhIeUhaIcIsKeIxZzSTs63gPu1AsU7a8f2FsXu2/PTpvZv35IdBWJrsPa3vhE+svnBF5xGataDwfZ9DL5BH34L02HjeVSwCebmnyyppx/+4/8UvPfOd7RMDEWnbwmLG0OTwr3c+f/fzP//muz67rv9sxVqGzaHQC+SNYjpiznErFu4YGssVgva8MHJZdUY6XhjZun7TTWWteqJp7WUuwZF2ykkUVenSB79oCfn+lWeGzqHQCzRNOhE98ejFuUI5QP0hgtIqakX+OjJw/aO3KdZxK+pqNf3/zKxZ28JKOYlPP3rbmqX9S5K9zByi57C0jkDepRjxqD3fDXkNBhOcVzK7P/CT6wYn93bYccXqjW9TrKOWMzix/7vPPXzDGR91WVkUmkueW0eg6e9sEOoPAa5WlpDbRgffc981r2aG0pHEzNpzEIp1xHJ+s3MzM4frWQitI9A0Qdj9yrNnbHDtfdfsqGYPAAbbQu4a31tS5YjlMDgsc4wtKNC8o7SWB2rPjsxQqpo9Hgx2LDtEvR+PMHX4Q4HSWgqx/UDtqdEeASop9+iupY60NeuwlB8YgZqL0koKsW1s8D33XvNqzfYAkEKUlXv+sacBCNeZDRNhTaOx5AJgS2t/bvyMZSdf0n+OZg7+goKZhKmtQaax5AJgCTlWyPalFnz3fddGLQfh6T57GIGaQMPJZQtrJD++evGbnvjIt47t7tPMoTsdZiLML40nl7CG85lTl/T/5yU3dcdSXg2b7dY2ndYRSDMzT52MJ5AQNAdZ0HByHbDnuCl7OJT2oDUEYrBmliTw+jMAs31iUmklvdnC+pPrgD03T9kTtuSaJvQCaWZBJIm2j+3+w+6Xt44ORKRz/IIVb+87PunE9aydGWhacoXZHoRdIO/MUbaUv+5X37nvhcdHC1P3SLSEXJ5e/Pm3f/DyUy7QzNTs+d1mJZcOuT0ItUBedRnKDl9w/3W/H3ypO5bqiaW8/2Jgz+TIFQ/f8vzebd9613pXKylEs7pEJrlmEu4NcLW67OENvx986YiOHu8EuPdSWkWkvTDRdfvTG2/57X9YQirdnEXHryVXg/b0t5I9CK9ArlaCaONLv3p4y6bFHd1FVT5o/l8zu1ot6Oi+9pffue2p+y0hazzSFTDJ9UbCuhle1/i+Fx53pF2humjN3bHU1b+447anN/p0yM9s4UHJFbrZwgqEsg/EzILEZLmwdXTAkbY+/BoyBgPojqWueuxbAK8/dZ23zqve32jGXIcjlAJ5FN1Stpyvejy8JdI9sdRVj90Bxvo1dTtkkqsCodweb1Te4cQXxDrL7FZ9P4OZ0dNQlpnkqkxYN0mxcqR10qJjim6plq81gxnsZdltT9fapzZjrqqEd6sIwBWnnG8Jq8YVxN4V0F6W1TIuM8lVC2HdMElCsV6ztP/a0z68b3y/rO2K1NqzzCRXjYS4Ey1IaNb/dMbHcuXC15+6vzPagRoeeVnLuMyMuWonxJtHgCDB4A3nfOqWcz41kp/wnulW9QcrZ5lJrroI/RYSCVer9WvW3XrulcP5cSLU5NBhsswkV72EOMI8CPAO//o160C46rHbe2JpNJRlJVV2pG2Sqy5CL5DHlEOnrgPo6sdu746lcECRCsycY9TMV625ZOvowNr7Pm+Sq3ZaRCC85tDFYL7qF3f0xJJgqu4QGEzdseS1v7wrU8g+svWpbaOD3bFkO6/QqIvWEQg+sowY6UjiK7/5t5gd6Yp2mOSqnZYSCA1nGcDMXbGkZq7xdoVtnlzTtJpAaDTLANS+6Mwk1zStudnTWfa1d3pj+2auim6f81y10IIVyKOxLKuKSa6DaOWNn86yuuYYK9C2s4UVaPHtb2KWmeQ6JC0bYdM0JctMch2OttgLPrPMJFcF2mVHNJxlJrkq0/oRNk0DWWaSqyrttTsOlWWV3mySqyptt0dmZtlYYVIKeUiLbGFlipMmuaoS0J3CzHrWntxkCVnWav2p6/7+7ZfuHd8nhbCE9PpEBBIkHGmNFMaXJnt/fPGXg2DPrO4NnwSuD8TMtm3tH8m8MjDU3ZmcpSePWEIorb/yjisEia/+9l7NOmpFLCGZVUm5ebfwtiX93z//+kWJrvm1x9v80czEK4NDEccO0HNkDhA4gQBIIUq5/B83/+WU/mO05tm49Zt3DzyAv3zW5e9c8da7/vjQn/dtG85nolZkWWrhBW86/ZOrL4zb0XnvNWtmAby0dceePSOxeFQ36R4jTSSIAjEzWdYDj/zv5Ze+d/YeIEcAQJr1WctPOWv5KXm3OJIbj9qOt4oIU/cfmueIZ2YS4kePPOkWiyIRC5w+wewDKa0THfEnNj371LMvCSGUmsX9Jkgo1pp1zIosTS3oiaUZUFox5v+pOVqzILFn/+i9Dz0e7Yg36xZHzSWIAgEQglyl1n/p265SqGFVoR8kCe/yIO9BggQcbmg2xyithaDrNvzL7t17IxEngB0gBFYgpXQimfjd089/7sZvSymYeba/fwQSTV025AfN7CplW/LOf//p9374s1RXynX93h1rlghiH8hDuSrdlb79uxulFLfdcCUApRS8G0AH4zA3HeapKmhJKaS8456ffPqGb3YkE3o2Q9wnlOhfO99tqISUYnx0/Lyz1my4/uMnH3f09L8Hs57747Xvxa6hff946/e+f/8jHckEgr2xQRcIgCVlJjORSiUuPO/0S973jlX9xyxZ1DPfjZoVhkfH//yX7Q8++uuND//P4ODeVFdqVgcQTSEEAgGQUriuymVzkGJBT+eKviMcxw7dg20Oh1detNavDuzZvXdYl8qRRCzqON4AIuCEQyAARBBCgrnkuqVSeeqpbMEt7XVDBMe2HccSJJTWQY6tmQS3E30QzF4nGpaUdjw0za4L75yXRggKzzThOxLezVnmuxWGKQI6D2QIC0Yggy+MQAZfGIEMvjACGXxhBDL4wghk8IU1ayv+DG2BlXNNETI0jnVCKjffbTCEGCpevXC+22AIMSa/DL4wAhl8YQQy+MIIZPCFEcjgCyOQwRdGIIMvjEAGXxiBDL4wAhl8YQQy+MIIZPDF/wPhZ+siAMzExwAAAABJRU5ErkJggg==" alt="Ícone do aplicativo Folha Rodelas" width="84" height="84" />
+      <div class="nome-app">Folha Rodelas<small>É esse ícone que vai ficar na tela inicial</small></div>
+    </div>
+    <button type="button" class="primary" id="btn-instalar-agora" data-action="instalar-agora" hidden>Instalar aplicativo agora</button>
+    <div class="passos-instalar mt">
+      <h2>iPhone (Safari)</h2>
+      <ol>
+        <li>Abra esta página no <strong>Safari</strong> (não dentro de outro aplicativo).</li>
+        <li>Toque no botão <strong>Compartilhar</strong> (quadrado com seta para cima).</li>
+        <li>Toque em <strong>Adicionar à Tela de Início</strong>.</li>
+        <li>Toque em <strong>Adicionar</strong>. Pronto: o ícone Folha Rodelas aparece na tela.</li>
+      </ol>
+    </div>
+    <div class="passos-instalar">
+      <h2>Android (Chrome)</h2>
+      <ol>
+        <li>Abra esta página no <strong>Chrome</strong> (não dentro de outro aplicativo).</li>
+        <li>Toque nos <strong>três pontinhos</strong> no canto de cima.</li>
+        <li>Toque em <strong>Instalar aplicativo</strong> ou <strong>Adicionar à tela inicial</strong>.</li>
+        <li>Confirme em <strong>Instalar</strong> / <strong>Adicionar</strong>. Pronto: o ícone Folha Rodelas aparece na tela.</li>
+      </ol>
+    </div>
+    <p class="hint">Depois de salvar, abra sempre pelo ícone Folha Rodelas na tela inicial.</p>
+    <button type="button" class="secondary mt" data-action="back" data-target="step-tipo">Voltar ao início</button>
+  </section>
+
+  <!-- PASSO 2: nome -->
+  <section class="step" id="step-nome">
+    <button type="button" class="back" data-action="back" data-target="step-tipo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1 id="nomeTitulo">Quem veio hoje?</h1>
+    <p class="sub" id="nomeSub">Toque no nome da pessoa.</p>
+    <div class="stack" id="nomeList"></div>
+  </section>
+
+  <!-- PASSO 3A: veio ou faltou -->
+  <section class="step" id="step-veio">
+    <button type="button" class="back" data-action="back" data-target="step-nome">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1 id="veioTitulo">Ele veio hoje?</h1>
+    <p class="sub">Toque na resposta certa.</p>
+    <div class="stack">
+      <button type="button" class="big" id="btn-veio" data-action="veio">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
+        <span>Veio hoje<small>Depois você tira a foto dele</small></span>
+      </button>
+      <button type="button" class="big" id="btn-faltou" data-action="faltou">
+        <span class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></span>
+        <span>Faltou hoje<small>Sem foto, só avisar</small></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- PASSO 3B: serviço -->
+  <section class="step" id="step-servico">
+    <button type="button" class="back" data-action="back" data-target="step-nome">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1 id="servicoTitulo">Qual serviço ele fez?</h1>
+    <p class="sub">Toque no serviço de hoje.</p>
+    <div class="stack" id="servicoList"></div>
+  </section>
+
+  <!-- PASSO 4: metragem -->
+  <section class="step" id="step-metragem">
+    <button type="button" class="back" data-action="back" data-target="step-servico">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1 id="metragemTitulo">Quanto ele fez?</h1>
+    <p class="sub" id="metragemSub">Digite a metragem de hoje.</p>
+    <div class="measure">
+      <input id="metragemInput" type="text" inputmode="decimal" autocomplete="off"
+             aria-label="Metragem" placeholder="0" />
+      <div class="unit" id="metragemUnit">m²</div>
+    </div>
+    <p class="hint" id="metragemHint">Exemplo: 12,5</p>
+    <div class="erro" id="metragemErro" role="alert">Digite a metragem para continuar. Exemplo: 12,5</div>
+    <button type="button" class="primary mt" data-action="metragem-continuar">Continuar</button>
+  </section>
+
+  <!-- PASSO 5: foto -->
+  <section class="step" id="step-foto">
+    <button type="button" class="back" data-action="foto-back">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1 id="fotoTitulo">Tire a foto</h1>
+    <p class="sub" id="fotoSub">Toque no botão laranja para abrir a câmera. A foto já sai com a localização GPS (latitude e longitude), a data e a hora gravados nela. Deixe o GPS do celular ligado e permita a localização quando ele pedir.</p>
+    <div class="gps-status" id="gpsStatus" role="status" aria-live="polite">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span class="gps-txt" id="gpsStatusTxt">Buscando localização GPS…</span>
+      <button type="button" class="gps-retry" id="btn-gps-retry" data-action="gps-retry" hidden>Tentar de novo</button>
+    </div>
+
+    <div id="fotoVazia">
+      <div class="photo-box">
+        <div class="cam"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z"/><circle cx="12" cy="13" r="4"/></svg></div>
+        <p id="fotoDica">Foto da pessoa<span>Mostre o rosto dele na obra</span></p>
+      </div>
+      <label class="primary mt" for="fotoInput" tabindex="0">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2Z"/><circle cx="12" cy="13" r="4"/></svg>
+        Tirar foto
+      </label>
+      <button type="button" class="link-btn" data-action="sem-foto">Continuar sem foto</button>
+    </div>
+
+    <div id="fotoPronta" hidden>
+      <img class="photo-preview" id="fotoPreview" alt="Foto tirada agora" />
+      <button type="button" class="primary mt" id="btn-foto-ok" data-action="foto-ok">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <span id="fotoOkTxt">Foto boa, continuar</span>
+      </button>
+      <label class="secondary mt" for="fotoInput" tabindex="0">Tirar outra foto</label>
+    </div>
+    <input class="sr-only" id="fotoInput" type="file" accept="image/*" capture="environment" aria-label="Tirar foto" />
+  </section>
+
+  <!-- CRIAR: menu -->
+  <section class="step" id="step-criar">
+    <button type="button" class="back" data-action="back" data-target="step-tipo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1>Criar</h1>
+    <p class="sub">Chegou gente nova na obra? Adicione aqui. Chamou carro pipa, eletricista ou comprou água? Crie em Outros / Bicos. Alguém saiu? Exclua da lista.</p>
+    <div class="stack">
+      <button type="button" class="big" data-action="criar-adicionar">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
+        <span>Adicionar pessoa nova<small>Ajudante, pedreiro, carpinteiro ou ferragem / armador</small></span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <button type="button" class="big" data-action="criar-outros">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span>
+        <span>Adicionar em Outros / Bicos<small>Carro pipa, eletricista, água, acerto da obra</small></span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <button type="button" class="big" data-action="criar-excluir">
+        <span class="ico"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></svg></span>
+        <span>Excluir quem saiu<small>Tira o nome ou o item da lista da obra</small></span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- CRIAR: categoria -->
+  <section class="step" id="step-criar-categoria">
+    <button type="button" class="back" data-action="back" data-target="step-criar">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1>Ele é o quê?</h1>
+    <p class="sub">Toque na função da pessoa nova.</p>
+    <div class="stack">
+      <button type="button" class="big" data-action="nova-cat" data-cat="ajudante">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span>
+        <span>Ajudante</span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <button type="button" class="big" data-action="nova-cat" data-cat="pedreiro">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-6 7 6v11"/><path d="M9.5 21v-6h5v6"/></svg></span>
+        <span>Pedreiro</span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <button type="button" class="big" data-action="nova-cat" data-cat="carpinteiro">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 12-8.5 8.5a2.12 2.12 0 1 1-3-3L12 9"/><path d="M17.64 15 22 10.64"/><path d="m20.91 11.7-1.25-1.44c-.6-.69-1.7-.9-2.51-.41l-1.06.63a2 2 0 0 1-2.12-.08l-4.7-3.22a2 2 0 0 1-.5-2.8l.3-.46A2 2 0 0 1 11.2 3h.01"/></svg></span>
+        <span>Carpinteiro<small>Forma e desforma</small></span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <button type="button" class="big" data-action="nova-cat" data-cat="armador">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v18M12 3v18M20 3v18M3 8h18M3 16h18"/></svg></span>
+        <span>Ferragem / Armador<small>Quem monta o ferro</small></span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- CRIAR: nome -->
+  <section class="step" id="step-criar-nome">
+    <button type="button" class="back" data-action="back" data-target="step-criar-categoria">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1 id="criarNomeTitulo">Qual é o nome dele?</h1>
+    <p class="sub">Digite o nome do colaborador.</p>
+    <input class="name-input" id="novoNomeInput" type="text" autocomplete="off"
+           autocapitalize="words" aria-label="Nome do colaborador novo" placeholder="Nome da pessoa" />
+    <div class="erro" id="novoNomeErro" role="alert">Digite o nome para continuar.</div>
+    <button type="button" class="primary mt" data-action="novo-continuar">Continuar</button>
+  </section>
+
+  <!-- CRIAR: diária ou produção -->
+  <section class="step" id="step-criar-forma">
+    <button type="button" class="back" data-action="back" data-target="step-criar-nome">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1 id="criarFormaTitulo">Diária ou produção?</h1>
+    <p class="sub">Toque em como ele recebe. Ele já entra na lista certa.</p>
+    <div class="stack">
+      <button type="button" class="big" data-action="nova-diaria">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></span>
+        <span>Diária<small>Entra na lista de presença — veio ou faltou</small></span>
+      </button>
+      <button type="button" class="big" data-action="nova-producao">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 6H3a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2Z"/><path d="M7 6v4M12 6v4M17 6v4"/></svg></span>
+        <span>Produção<small>Entra na lista de produção — serviço e metragem</small></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- CRIAR OUTROS: descrição -->
+  <section class="step" id="step-criar-outros">
+    <button type="button" class="back" data-action="criar-outros-back">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1>O que é?</h1>
+    <p class="sub">Escreva o nome ou o que é. Exemplo: carro pipa, eletricista João, água mineral, acerto da obra.</p>
+    <input class="name-input" id="novoOutrosInput" type="text" autocomplete="off"
+           autocapitalize="sentences" aria-label="Descrição do item em Outros" placeholder="Exemplo: Carro pipa" />
+    <div class="erro" id="novoOutrosErro" role="alert">Escreva o que é para continuar.</div>
+    <button type="button" class="primary mt" data-action="novo-outros-continuar">Adicionar em Outros</button>
+  </section>
+
+  <!-- CRIAR OUTROS: pronto -->
+  <section class="step" id="step-criar-outros-pronto">
+    <h1>Pronto!</h1>
+    <p class="sub">Item criado na lista de Outros da obra.</p>
+    <div class="ok-box">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+      <span id="criarOutrosProntoTxt">Item adicionado.</span>
+    </div>
+    <div class="erro" id="criarOutrosEnvioErro" role="alert">O item já ficou salvo neste aparelho, mas o aviso não foi enviado. Confira a internet e tente de novo.</div>
+    <button type="button" class="secondary mt" id="btn-criar-outros-retry" data-action="retry" hidden>Tentar enviar o aviso de novo</button>
+    <button type="button" class="primary mt" data-action="lancar-novo-outros">Lançar isso agora</button>
+    <button type="button" class="secondary mt" data-action="criar-outros-outro">Criar outro item</button>
+    <button type="button" class="secondary mt" data-action="back" data-target="step-tipo">Voltar ao início</button>
+  </section>
+
+  <!-- CRIAR: pronto -->
+  <section class="step" id="step-criar-pronto">
+    <h1>Pronto!</h1>
+    <p class="sub">Pessoa criada na lista da obra.</p>
+    <div class="ok-box">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+      <span id="criarProntoTxt">Pessoa adicionada.</span>
+    </div>
+    <div class="erro" id="criarEnvioErro" role="alert">O nome já ficou salvo neste aparelho, mas o aviso não foi enviado. Confira a internet e tente de novo.</div>
+    <button type="button" class="secondary mt" id="btn-criar-retry" data-action="retry" hidden>Tentar enviar o aviso de novo</button>
+    <button type="button" class="primary mt" data-action="lancar-novo">Lançar essa pessoa agora</button>
+    <button type="button" class="secondary mt" data-action="back" data-target="step-tipo">Voltar ao início</button>
+  </section>
+
+  <!-- EXCLUIR: categoria -->
+  <section class="step" id="step-excluir-tipo">
+    <button type="button" class="back" data-action="back" data-target="step-criar">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1>Quem saiu?</h1>
+    <p class="sub">Toque na função de quem saiu da obra.</p>
+    <div class="stack">
+      <button type="button" class="big" data-action="excluir-cat" data-cat="ajudante">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg></span>
+        <span>Ajudante</span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <button type="button" class="big" data-action="excluir-cat" data-cat="pedreiro">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V10l7-6 7 6v11"/><path d="M9.5 21v-6h5v6"/></svg></span>
+        <span>Pedreiro</span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <button type="button" class="big" data-action="excluir-cat" data-cat="carpinteiro">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 12-8.5 8.5a2.12 2.12 0 1 1-3-3L12 9"/><path d="M17.64 15 22 10.64"/><path d="m20.91 11.7-1.25-1.44c-.6-.69-1.7-.9-2.51-.41l-1.06.63a2 2 0 0 1-2.12-.08l-4.7-3.22a2 2 0 0 1-.5-2.8l.3-.46A2 2 0 0 1 11.2 3h.01"/></svg></span>
+        <span>Carpinteiro</span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <button type="button" class="big" data-action="excluir-cat" data-cat="armador">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3v18M12 3v18M20 3v18M3 8h18M3 16h18"/></svg></span>
+        <span>Ferragem / Armador</span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+      <button type="button" class="big" data-action="excluir-cat" data-cat="outros">
+        <span class="ico"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span>
+        <span>Outros<small>Carro pipa, eletricista, água, acerto</small></span>
+        <svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- EXCLUIR: nome -->
+  <section class="step" id="step-excluir-nome">
+    <button type="button" class="back" data-action="back" data-target="step-excluir-tipo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1 id="excluirNomeTitulo">Qual pessoa saiu?</h1>
+    <p class="sub">Toque em Excluir em quem saiu da obra.</p>
+    <div class="stack" id="excluirList"></div>
+  </section>
+
+  <!-- EXCLUIR: confirmar -->
+  <section class="step" id="step-excluir-confirm">
+    <button type="button" class="back" data-action="back" data-target="step-excluir-nome">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1 id="excluirConfirmTitulo">Excluir da lista?</h1>
+    <p class="sub">Ele some da lista deste aparelho e o aviso vai para o escritório.</p>
+    <button type="button" class="primary danger-btn" data-action="excluir-sim">Sim, excluir</button>
+    <button type="button" class="secondary mt" data-action="back" data-target="step-excluir-nome">Não, voltar</button>
+  </section>
+
+  <!-- EXCLUIR: pronto -->
+  <section class="step" id="step-excluir-pronto">
+    <h1>Pronto!</h1>
+    <p class="sub">Saiu da lista da obra.</p>
+    <div class="ok-box">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+      <span id="excluirProntoTxt">Pessoa excluída.</span>
+    </div>
+    <div class="erro" id="excluirEnvioErro" role="alert">O nome já saiu deste aparelho, mas o aviso não foi enviado. Confira a internet e tente de novo.</div>
+    <button type="button" class="secondary mt" id="btn-excluir-retry" data-action="retry" hidden>Tentar enviar o aviso de novo</button>
+    <button type="button" class="primary mt" data-action="excluir-outra">Excluir outra pessoa ou item</button>
+    <button type="button" class="secondary mt" data-action="back" data-target="step-tipo">Voltar ao início</button>
+  </section>
+
+  <!-- OUTROS: lista -->
+  <section class="step" id="step-outros">
+    <button type="button" class="back" data-action="back" data-target="step-tipo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1>Outros / Bicos</h1>
+    <p class="sub">Toque no bico ou item de hoje: carro pipa, eletricista, água, acerto da obra. Não tem na lista? Crie um novo.</p>
+    <div class="stack" id="outrosList"></div>
+  </section>
+
+  <!-- OUTROS: valor combinado e Pix -->
+  <section class="step" id="step-outros-valor">
+    <button type="button" class="back" data-action="back" data-target="step-outros">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1 id="outrosValorTitulo">Qual o valor combinado?</h1>
+    <p class="sub">Digite o valor que foi combinado nesse bico. O pagamento cai no dia 15 ou 30, conforme a data de hoje.</p>
+    <div class="measure">
+      <div class="unit">R$</div>
+      <input id="valorInput" type="text" inputmode="decimal" autocomplete="off"
+             aria-label="Valor combinado em reais" placeholder="0,00" />
+    </div>
+    <div class="erro" id="valorErro" role="alert">Digite o valor combinado para continuar. Exemplo: 350,00</div>
+    <label class="field-label" for="pixInput">Pix de quem vai receber (se tiver)</label>
+    <input class="text-input" id="pixInput" type="text" autocomplete="off"
+           autocapitalize="none" placeholder="Chave Pix ou nome de quem recebe" />
+    <label class="field-label" for="detalheInput">Detalhe (se quiser)</label>
+    <input class="text-input" id="detalheInput" type="text" autocomplete="off"
+           autocapitalize="sentences" placeholder="Exemplo: 2 viagens de água" />
+    <button type="button" class="primary mt" data-action="valor-continuar">Continuar</button>
+  </section>
+
+  <!-- PASSO FINAL: conferir e enviar -->
+  <section class="step" id="step-enviar">
+    <button type="button" class="back" data-action="enviar-back">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+      Voltar
+    </button>
+    <h1 id="enviarTitulo">Confira e envie</h1>
+    <p class="sub" id="enviarSub">Se estiver tudo certo, toque no botão verde.</p>
+    <div class="resumo" id="resumo"></div>
+    <div id="enviarBox">
+      <button type="button" class="primary send-btn" id="btn-enviar" data-action="enviar">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+        <span id="enviarTxt">Enviar</span>
+      </button>
+      <div class="erro" id="enviarErro" role="alert">Não deu para enviar agora. Confira a internet e toque de novo.</div>
+    </div>
+    <div id="enviadoBox" hidden>
+      <div class="ok-box">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+        <span>Enviado! Já ficou anexado no sistema.</span>
+      </div>
+    </div>
+    <button type="button" class="secondary mt" data-action="outro-inicio">Voltar ao início</button>
+  </section>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Folha de Ponto — Obra Rodelas.
+     Um arquivo só, sem nada de fora: abre direto no Safari/Chrome do
+     celular. Um único ouvinte de clique cuida de todos os botões. */
+
+  var SUPABASE_URL = "https://vgzhiwruscbdgnkweqrr.supabase.co";
+  var SUPABASE_KEY = "sb_publishable_SYPIDhOX0cZSSbo09PPmng_Emf1CZwS";
+
+  var AJUDANTES_PADRAO = ["Sergio","Jairo","Jukinha","Daniel","Cabelinho","Ajudante de Chico"];
+  var PEDREIROS_PADRAO = ["Elenaldo","Liomar","Chico","Alencar","Fabio"];
+
+  var CATEGORIAS = {
+    ajudante:    { label:"Ajudante",           nomeDe:"do ajudante",    plural:"ajudantes" },
+    pedreiro:    { label:"Pedreiro",           nomeDe:"do pedreiro",    plural:"pedreiros" },
+    carpinteiro: { label:"Carpinteiro",        nomeDe:"do carpinteiro", plural:"carpinteiros" },
+    armador:     { label:"Ferragem / Armador", nomeDe:"do armador",     plural:"ferragem / armador" },
+    outros:      { label:"Outros",             nomeDe:"de Outros",      plural:"outros" }
+  };
+  function categoriaLabel(cat){ return CATEGORIAS[cat] ? CATEGORIAS[cat].label : cat; }
+  function formaLabel(forma){ return forma === "diaria" ? "Diária" : "Produção"; }
+
+  var SERVICOS_POR_CATEGORIA = {
+    pedreiro: [
+      { nome:"Levante",           unidade:"m²",       dica:"Metragem do levante de hoje, em metros quadrados.", exemplo:"Exemplo: 18,5" },
+      { nome:"Chapisco + Reboco", unidade:"m²",       dica:"Metragem de chapisco e reboco de hoje, em metros quadrados.", exemplo:"Exemplo: 25" },
+      { nome:"Baldrame",          unidade:"m",        dica:"Metros de baldrame feitos hoje.", exemplo:"Exemplo: 32,5" },
+      { nome:"Verga / Cinta",     unidade:"m",        dica:"Metros de verga ou cinta feitos hoje.", exemplo:"Exemplo: 14" },
+      { nome:"Pilar",             unidade:"pilares",  dica:"Quantos pilares ele fez hoje?", exemplo:"Exemplo: 6" }
+    ],
+    carpinteiro: [
+      { nome:"Forma",             unidade:"m²",       dica:"Metragem de forma feita hoje, em metros quadrados.", exemplo:"Exemplo: 15" },
+      { nome:"Desforma",          unidade:"m²",       dica:"Metragem de desforma feita hoje, em metros quadrados.", exemplo:"Exemplo: 15" },
+      { nome:"Outro serviço",     unidade:"unidades", dica:"Quantas unidades ele fez hoje?", exemplo:"Exemplo: 4" }
+    ],
+    armador: [
+      { nome:"Ferragem montada",  unidade:"kg",       dica:"Quilos de ferragem montada hoje.", exemplo:"Exemplo: 120" },
+      { nome:"Arranques",         unidade:"unidades", dica:"Quantos arranques ele montou hoje?", exemplo:"Exemplo: 20" },
+      { nome:"Outro serviço",     unidade:"unidades", dica:"Quantas unidades ele fez hoje?", exemplo:"Exemplo: 4" }
+    ],
+    ajudante: [
+      { nome:"Serviço",           unidade:"m²",       dica:"Metragem do serviço de hoje, em metros quadrados.", exemplo:"Exemplo: 10" },
+      { nome:"Serviço",           unidade:"m",        dica:"Metros do serviço feitos hoje.", exemplo:"Exemplo: 10" },
+      { nome:"Serviço",           unidade:"unidades", dica:"Quantas unidades ele fez hoje?", exemplo:"Exemplo: 4" }
+    ]
+  };
+
+  function $(id){ return document.getElementById(id); }
+  function esc(s){
+    return String(s).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+  function pad2(n){ return (n < 10 ? "0" : "") + n; }
+  function trim(s){ return String(s == null ? "" : s).replace(/^\s+|\s+$/g, ""); }
+
+  /* Lista da equipe neste aparelho. Se o aparelho bloquear o
+     armazenamento, a lista vale só enquanto a página estiver aberta. */
+  var EQUIPE_KEY = "folhaPontoEquipeRodelasV2";
+  var EQUIPE_KEY_ANTIGA = "folhaPontoEquipeRodelasV1";
+  function lerSalvo(chave){
+    try { return window.localStorage.getItem(chave); } catch (e) { return null; }
+  }
+  function listaValida(v){
+    if (!v || Object.prototype.toString.call(v) !== "[object Array]") return false;
+    for (var i = 0; i < v.length; i++)
+      if (typeof v[i] !== "string" || !trim(v[i])) return false;
+    return true;
+  }
+  function pessoaValida(p){
+    return !!p && typeof p.nome === "string" && !!trim(p.nome)
+      && !!CATEGORIAS[p.categoria] && p.categoria !== "outros"
+      && (p.forma === "diaria" || p.forma === "producao");
+  }
+  function equipePadrao(){
+    var pessoas = [], i;
+    for (i = 0; i < AJUDANTES_PADRAO.length; i++)
+      pessoas.push({ nome:AJUDANTES_PADRAO[i], categoria:"ajudante", forma:"diaria" });
+    for (i = 0; i < PEDREIROS_PADRAO.length; i++)
+      pessoas.push({ nome:PEDREIROS_PADRAO[i], categoria:"pedreiro", forma:"producao" });
+    return { pessoas:pessoas, outros:[] };
+  }
+  function carregarEquipe(){
+    var salva = null, antiga = null, i, pessoas;
+    try { salva = JSON.parse(lerSalvo(EQUIPE_KEY)); } catch (e) {}
+    if (salva && listaValida(salva.outros)
+        && Object.prototype.toString.call(salva.pessoas) === "[object Array]"){
+      for (i = 0; i < salva.pessoas.length; i++)
+        if (!pessoaValida(salva.pessoas[i])) return equipePadrao();
+      return salva;
+    }
+    try { antiga = JSON.parse(lerSalvo(EQUIPE_KEY_ANTIGA)); } catch (e) {}
+    if (antiga && listaValida(antiga.ajudantes) && listaValida(antiga.pedreiros)){
+      pessoas = [];
+      for (i = 0; i < antiga.ajudantes.length; i++)
+        pessoas.push({ nome:antiga.ajudantes[i], categoria:"ajudante", forma:"diaria" });
+      for (i = 0; i < antiga.pedreiros.length; i++)
+        pessoas.push({ nome:antiga.pedreiros[i], categoria:"pedreiro", forma:"producao" });
+      return { pessoas:pessoas, outros:[] };
+    }
+    return equipePadrao();
+  }
+  var equipe = carregarEquipe();
+  var PESSOAS = equipe.pessoas;
+  var OUTROS = equipe.outros;
+  function salvarEquipe(){
+    try {
+      window.localStorage.setItem(EQUIPE_KEY,
+        JSON.stringify({ pessoas:PESSOAS, outros:OUTROS }));
+    } catch (e) {}
+  }
+
+  function novoEstado(){
+    return { tipo:null, nome:null, categoria:null, veio:null, servico:null,
+      metragem:null, valor:null, pix:"", detalhe:"", foto:false, fotoFile:null,
+      fotoPath:null, fotoBlob:null, fotoCarimbo:null, fotoCarimbada:null,
+      fotoGPS:false, gpsFoto:null, carimbando:false,
+      modo:"lancar", novoNome:null, novaCategoria:null,
+      novaForma:null, novoOutros:null, excluirCategoria:null,
+      excluirNome:null, excluirForma:null, pendente:null, enviando:false };
+  }
+  var estado = novoEstado();
+  var lancados = [];
+
+  /* Data e hora sempre no fuso da obra (America/Bahia), mesmo se o
+     relógio do aparelho estiver em outro fuso. */
+  function partesBahia(d){
+    try {
+      var fmt = new Intl.DateTimeFormat("pt-BR", { timeZone:"America/Bahia",
+        day:"2-digit", month:"2-digit", year:"numeric",
+        hour:"2-digit", minute:"2-digit", second:"2-digit", hourCycle:"h23" });
+      var p = {}, parts = fmt.formatToParts(d), i;
+      for (i = 0; i < parts.length; i++) p[parts[i].type] = parts[i].value;
+      if (p.day && p.month && p.year && p.hour) return p;
+    } catch (e) {}
+    return { day:pad2(d.getDate()), month:pad2(d.getMonth() + 1),
+      year:String(d.getFullYear()), hour:pad2(d.getHours()),
+      minute:pad2(d.getMinutes()), second:pad2(d.getSeconds()) };
+  }
+  function agora(){
+    var p = partesBahia(new Date());
+    return { data: p.day + "/" + p.month + "/" + p.year,
+             hora: p.hour + ":" + p.minute };
+  }
+  function carimboQuando(quando){
+    var p = partesBahia(quando || new Date());
+    return p.day + "/" + p.month + "/" + p.year
+      + " às " + p.hour + ":" + p.minute + ":" + p.second;
+  }
+  function rotuloCarimbo(){
+    if (estado.tipo === "outros") return estado.nome + " · Outros / Bicos";
+    if (estado.tipo === "diaria")
+      return estado.nome + " · Diária" + (estado.veio === false ? " — Faltou" : " — Veio hoje");
+    return estado.nome + " · Produção"
+      + (estado.servico ? " — " + estado.servico.nome : "");
+  }
+  try {
+    $("hoje").textContent = new Date().toLocaleDateString("pt-BR",
+      { weekday:"long", day:"numeric", month:"long", year:"numeric",
+        timeZone:"America/Bahia" });
+  } catch (e) { $("hoje").textContent = agora().data; }
+
+  var PASSOS = {
+    instalar:     { total:2, mapa:{ "step-tipo":1, "step-instalar":2 } },
+    criar:        { total:5, mapa:{ "step-tipo":1, "step-criar":2, "step-criar-categoria":3,
+                    "step-criar-nome":4, "step-criar-forma":5, "step-criar-pronto":5 } },
+    "criar-outros":{ total:3, mapa:{ "step-tipo":1, "step-criar":2, "step-outros":2,
+                    "step-criar-outros":3, "step-criar-outros-pronto":3 } },
+    excluir:      { total:5, mapa:{ "step-tipo":1, "step-criar":2, "step-excluir-tipo":3,
+                    "step-excluir-nome":4, "step-excluir-confirm":5, "step-excluir-pronto":5 } },
+    producao:     { total:6, mapa:{ "step-tipo":1, "step-nome":2, "step-servico":3,
+                    "step-metragem":4, "step-foto":5, "step-enviar":6 } },
+    outros:       { total:5, mapa:{ "step-tipo":1, "step-outros":2, "step-outros-valor":3,
+                    "step-foto":4, "step-enviar":5 } },
+    diaria:       { total:5, mapa:{ "step-tipo":1, "step-nome":2, "step-veio":3,
+                    "step-foto":4, "step-enviar":5 } }
+  };
+  function irPara(id){
+    var steps = document.querySelectorAll(".step"), i;
+    for (i = 0; i < steps.length; i++){
+      if (steps[i].id === id) steps[i].classList.add("active");
+      else steps[i].classList.remove("active");
+    }
+    var fluxo = PASSOS[estado.modo] || PASSOS[estado.tipo] || PASSOS.diaria;
+    var atual = fluxo.mapa[id] || 1;
+    if (atual > fluxo.total) atual = fluxo.total;
+    $("fill").style.width = Math.round(atual / fluxo.total * 100) + "%";
+    $("passoTxt").textContent = "Passo " + atual + " de " + fluxo.total;
+    try { window.scrollTo(0, 0); } catch (e) {}
+  }
+
+  var toastTimer = null;
+  function toast(msg){
+    var t = $("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 3200);
+  }
+  function focar(id){
+    setTimeout(function(){ try { $(id).focus(); } catch (e) {} }, 80);
+  }
+
+  function jaLancado(nome, tipo){
+    for (var i = 0; i < lancados.length; i++)
+      if (lancados[i].nome === nome && lancados[i].tipo === tipo) return lancados[i];
+    return null;
+  }
+
+  /* ---------- Listas ---------- */
+  function montarNomes(){
+    var forma = estado.tipo, html = "", i, p, feito, achou = false;
+    $("nomeTitulo").textContent = forma === "diaria" ? "Quem veio hoje?" : "Quem fez produção?";
+    $("nomeSub").textContent = forma === "diaria"
+      ? "Toque no nome de quem é diária." : "Toque no nome de quem é produção.";
+    for (i = 0; i < PESSOAS.length; i++){
+      p = PESSOAS[i];
+      if (p.forma !== forma) continue;
+      achou = true;
+      feito = jaLancado(p.nome, estado.tipo);
+      html += '<button type="button" class="big name-btn" data-action="nome" data-nome="'
+        + esc(p.nome) + '" data-cat="' + esc(p.categoria) + '">'
+        + "<span>" + esc(p.nome)
+        + '<span class="meta">' + esc(categoriaLabel(p.categoria)) + " · " + formaLabel(p.forma) + "</span></span>"
+        + (feito ? '<span class="done">✓ já lançado</span>' : "")
+        + "</button>";
+    }
+    if (!achou)
+      html = '<div class="empty-box">Ninguém na lista de ' + formaLabel(forma).toLowerCase()
+        + ' ainda. Crie a pessoa na aba Criar.</div>'
+        + '<button type="button" class="primary" data-action="criar">Criar pessoa</button>';
+    $("nomeList").innerHTML = html;
+  }
+
+  function servicosAtuais(){
+    return SERVICOS_POR_CATEGORIA[estado.categoria] || SERVICOS_POR_CATEGORIA.ajudante;
+  }
+  function montarServicos(){
+    var servicos = servicosAtuais(), html = "", i;
+    for (i = 0; i < servicos.length; i++)
+      html += '<button type="button" class="big" data-action="servico" data-indice="' + i + '">'
+        + "<span>" + esc(servicos[i].nome)
+        + "<small>Medido em " + esc(servicos[i].unidade) + "</small></span>"
+        + '<svg class="arrow" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>'
+        + "</button>";
+    $("servicoList").innerHTML = html;
+  }
+
+  function montarOutros(){
+    var html = "", i, feito;
+    for (i = 0; i < OUTROS.length; i++){
+      feito = jaLancado(OUTROS[i], "outros");
+      html += '<button type="button" class="big name-btn" data-action="outros-item" data-nome="'
+        + esc(OUTROS[i]) + '"><span>' + esc(OUTROS[i])
+        + '<span class="meta">Outros / Bicos</span></span>'
+        + (feito ? '<span class="done">✓ já lançado</span>' : "")
+        + "</button>";
+    }
+    if (!OUTROS.length)
+      html = '<div class="empty-box">Nenhum bico criado ainda. Crie o primeiro: carro pipa, eletricista, água…</div>';
+    html += '<button type="button" class="primary" data-action="criar-outros">+ Criar novo em Outros</button>';
+    $("outrosList").innerHTML = html;
+  }
+
+  function prepararValor(){
+    $("outrosValorTitulo").textContent = estado.nome + ": qual o valor combinado?";
+    $("valorInput").value = "";
+    $("pixInput").value = "";
+    $("detalheInput").value = "";
+    $("valorErro").classList.remove("show");
+    irPara("step-outros-valor");
+    focar("valorInput");
+  }
+
+  /* Pagamento do bico: lançado até o dia 15, paga dia 15; depois,
+     paga dia 30 (ou último dia do mês). Dia 31 cai no dia 15 seguinte. */
+  function diaPagamento(){
+    var hoje = new Date(), ano = hoje.getFullYear(), mes = hoje.getMonth(), dia = hoje.getDate(), alvo;
+    if (dia <= 15) alvo = new Date(ano, mes, 15);
+    else if (dia <= 30) alvo = new Date(ano, mes, Math.min(30, new Date(ano, mes + 1, 0).getDate()));
+    else alvo = new Date(ano, mes + 1, 15);
+    return { dia: alvo.getDate(),
+      data: pad2(alvo.getDate()) + "/" + pad2(alvo.getMonth() + 1) + "/" + alvo.getFullYear() };
+  }
+  function fmtMoeda(v){
+    try {
+      return Number(v).toLocaleString("pt-BR", { style:"currency", currency:"BRL" });
+    } catch (e) { return "R$ " + String(Number(v).toFixed(2)).replace(".", ","); }
+  }
+  function fmtMetragem(v){ return String(v).replace(".", ","); }
+
+  function prepararFoto(){
+    estado.foto = false;
+    estado.fotoFile = null;
+    estado.fotoPath = null;
+    estado.fotoBlob = null;
+    estado.fotoCarimbo = null;
+    estado.fotoCarimbada = null;
+    estado.fotoGPS = false;
+    estado.gpsFoto = null;
+    estado.carimbando = false;
+    $("btn-foto-ok").disabled = false;
+    $("fotoOkTxt").textContent = "Foto boa, continuar";
+    /* Pede o GPS já agora, antes da câmera abrir: quando a foto voltar,
+       a localização já está na mão para gravar nela. */
+    iniciarGPS(false);
+    try { $("fotoInput").value = ""; } catch (e) {}
+    $("fotoVazia").hidden = false;
+    $("fotoPronta").hidden = true;
+    if (estado.tipo === "diaria"){
+      $("fotoTitulo").textContent = "Foto de " + estado.nome;
+      $("fotoDica").innerHTML = "Foto da pessoa<span>Mostre o rosto dele na obra</span>";
+    } else if (estado.tipo === "outros"){
+      $("fotoTitulo").textContent = "Foto ou comprovante";
+      $("fotoDica").innerHTML = "Foto de " + esc(String(estado.nome).toLowerCase())
+        + "<span>Serviço feito, entrega ou comprovante</span>";
+    } else {
+      $("fotoTitulo").textContent = "Foto do serviço";
+      $("fotoDica").innerHTML = "Foto do " + esc(estado.servico.nome.toLowerCase())
+        + "<span>Mostre o serviço que " + esc(estado.nome) + " fez hoje</span>";
+    }
+    irPara("step-foto");
+  }
+
+  /* ---------- Envio ao Supabase (folha_ponto + bucket fotos) ---------- */
+  function requisicao(metodo, url, corpo, tipoConteudo, extra, pronto){
+    var xhr = new XMLHttpRequest(), terminou = false;
+    function fim(ok){ if (!terminou){ terminou = true; pronto(ok); } }
+    try {
+      xhr.open(metodo, url, true);
+      xhr.setRequestHeader("apikey", SUPABASE_KEY);
+      xhr.setRequestHeader("Authorization", "Bearer " + SUPABASE_KEY);
+      if (tipoConteudo) xhr.setRequestHeader("Content-Type", tipoConteudo);
+      if (extra) for (var k in extra) xhr.setRequestHeader(k, extra[k]);
+      xhr.timeout = 45000;
+      xhr.onreadystatechange = function(){
+        if (xhr.readyState === 4) fim(xhr.status >= 200 && xhr.status < 300);
+      };
+      xhr.onerror = function(){ fim(false); };
+      xhr.ontimeout = function(){ fim(false); };
+      xhr.send(corpo);
+    } catch (e) { fim(false); }
+  }
+  function enviarLinha(payload, pronto){
+    requisicao("POST", SUPABASE_URL + "/rest/v1/folha_ponto",
+      JSON.stringify(payload), "application/json", { "Prefer":"return=minimal" }, pronto);
+  }
+
+  function slugNome(nome){
+    var s = String(nome);
+    try { s = s.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); } catch (e) {}
+    return s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "foto";
+  }
+  function caminhoFoto(ext){
+    var p = partesBahia(new Date());
+    var dia = p.year + "-" + p.month + "-" + p.day;
+    var unico = Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
+    return "obra-rodelas/" + dia + "/" + slugNome(estado.nome) + "-" + unico + "." + ext;
+  }
+
+  /* ---------- Localização GPS da foto ----------
+     Pede a posição real do aparelho (latitude/longitude) e, se a
+     internet permitir, o endereço aproximado dessas coordenadas.
+     Se o GPS falhar ou a localização for negada, a foto sai marcada
+     "localização não capturada" — nunca inventa o local da obra. */
+  var gps = { status:"parado", lat:null, lon:null, precisao:null,
+              endereco:null, quando:0 };
+  var gpsAguardando = [];
+
+  function fmtCoord(v){ return Number(v).toFixed(6); }
+  function textoCoordenadas(g){
+    return fmtCoord(g.lat) + ", " + fmtCoord(g.lon)
+      + (g.precisao ? " (±" + Math.round(g.precisao) + " m)" : "");
+  }
+  function atualizarStatusGPS(){
+    var box = $("gpsStatus"), txt = $("gpsStatusTxt"), retry = $("btn-gps-retry");
+    if (!box || !txt) return;
+    box.className = "gps-status"
+      + (gps.status === "ok" ? " ok"
+         : (gps.status === "buscando" || gps.status === "parado") ? "" : " erro-gps");
+    if (gps.status === "ok")
+      txt.textContent = "Localização GPS: "
+        + (gps.endereco ? gps.endereco + " · " : "")
+        + textoCoordenadas(gps) + " — vai gravada na foto.";
+    else if (gps.status === "negado")
+      txt.textContent = "Localização não permitida. Ligue o GPS e permita a "
+        + "localização para este aplicativo nas configurações do celular. "
+        + "Sem isso, a foto sai marcada: localização não capturada.";
+    else if (gps.status === "falhou" || gps.status === "indisponivel")
+      txt.textContent = "Não deu para pegar a localização GPS agora. Confira "
+        + "se o GPS do celular está ligado. Sem isso, a foto sai marcada: "
+        + "localização não capturada.";
+    else
+      txt.textContent = "Buscando localização GPS… deixe o GPS ligado e "
+        + "permita a localização se o celular pedir.";
+    if (retry)
+      retry.hidden = !(gps.status === "negado" || gps.status === "falhou"
+                       || gps.status === "indisponivel");
+  }
+  function liberarGPS(){
+    var fila = gpsAguardando;
+    gpsAguardando = [];
+    for (var i = 0; i < fila.length; i++) fila[i]();
+  }
+  function aguardarGPS(pronto){
+    if (gps.status === "parado") iniciarGPS(false);
+    if (gps.status === "buscando") gpsAguardando.push(pronto);
+    else pronto();
+  }
+  /* Endereço aproximado das coordenadas (OpenStreetMap). Se não der
+     em 5 segundos, segue só com latitude e longitude. */
+  function buscarEndereco(pronto){
+    var terminou = false;
+    function fim(){ if (!terminou){ terminou = true; pronto(); } }
+    try {
+      var xhr = new XMLHttpRequest();
+      xhr.open("GET", "https://nominatim.openstreetmap.org/reverse?format=jsonv2"
+        + "&addressdetails=1&zoom=16&accept-language=pt-BR"
+        + "&lat=" + encodeURIComponent(gps.lat)
+        + "&lon=" + encodeURIComponent(gps.lon), true);
+      xhr.timeout = 5000;
+      xhr.onreadystatechange = function(){
+        if (xhr.readyState !== 4) return;
+        try {
+          var dados = JSON.parse(xhr.responseText), a = dados.address || {};
+          var partes = [], rua = a.road || a.pedestrian || a.footway || "";
+          if (rua) partes.push(rua + (a.house_number ? ", " + a.house_number : ""));
+          var bairro = a.suburb || a.neighbourhood || a.quarter || a.village || "";
+          if (bairro) partes.push(bairro);
+          var cidade = a.city || a.town || a.municipality || a.county || "";
+          if (cidade) partes.push(cidade + (a.state ? "/" + a.state : ""));
+          if (partes.length) gps.endereco = partes.join(", ");
+        } catch (e) {}
+        fim();
+      };
+      xhr.onerror = fim;
+      xhr.ontimeout = fim;
+      xhr.send();
+    } catch (e) { fim(); }
+  }
+  function iniciarGPS(forcar){
+    if (gps.status === "buscando") return;
+    /* Posição de menos de 3 minutos serve para a próxima foto. */
+    if (!forcar && gps.status === "ok" && Date.now() - gps.quando < 180000){
+      atualizarStatusGPS();
+      return;
+    }
+    if (!navigator.geolocation){
+      gps.status = "indisponivel";
+      atualizarStatusGPS();
+      liberarGPS();
+      return;
+    }
+    gps.status = "buscando";
+    atualizarStatusGPS();
+    try {
+      navigator.geolocation.getCurrentPosition(function(pos){
+        gps.lat = pos.coords.latitude;
+        gps.lon = pos.coords.longitude;
+        gps.precisao = pos.coords.accuracy || null;
+        gps.endereco = null;
+        gps.quando = pos.timestamp || Date.now();
+        gps.status = "ok";
+        atualizarStatusGPS();
+        buscarEndereco(function(){
+          atualizarStatusGPS();
+          liberarGPS();
+          /* Foto já tirada sem GPS e a localização chegou no "tentar de
+             novo": grava de novo, agora com as coordenadas. */
+          if (estado.fotoFile && estado.fotoCarimbada && !estado.fotoGPS
+              && !estado.carimbando)
+            carimbarAtual(estado.fotoFile);
+        });
+      }, function(erro){
+        gps.status = erro && erro.code === 1 ? "negado" : "falhou";
+        atualizarStatusGPS();
+        liberarGPS();
+      }, { enableHighAccuracy:true, timeout:15000, maximumAge:60000 });
+    } catch (e) {
+      gps.status = "falhou";
+      atualizarStatusGPS();
+      liberarGPS();
+    }
+  }
+  /* Carimba esperando o GPS terminar (com ou sem sucesso), e guarda
+     as coordenadas que foram gravadas nesta foto. */
+  function carimbarComGPS(file, pronto){
+    aguardarGPS(function(){
+      carimbarFoto(file, function(arq){
+        if (arq){
+          estado.fotoGPS = gps.status === "ok";
+          estado.gpsFoto = estado.fotoGPS
+            ? { lat:gps.lat, lon:gps.lon, precisao:gps.precisao,
+                endereco:gps.endereco }
+            : null;
+        }
+        pronto(arq);
+      });
+    });
+  }
+  function obsGPS(){
+    var g = estado.fotoCarimbada ? estado.gpsFoto
+          : (gps.status === "ok" ? gps : null);
+    if (!g) return "Localização GPS: não capturada";
+    return "Localização GPS: " + textoCoordenadas(g)
+      + (g.endereco ? " — endereço aproximado: " + g.endereco : "");
+  }
+
+  /* Grava o carimbo na própria foto antes de subir: localização GPS
+     (latitude/longitude e endereço aproximado, se houver), data e
+     hora (America/Bahia) e nome/tipo, numa faixa visível no rodapé
+     da imagem. Sem GPS, a faixa diz "não capturada".
+     A foto também é reduzida para ir rápido na internet da obra.
+     Se o aparelho não conseguir carimbar (formato estranho), sobe o
+     arquivo original — o lançamento nunca fica preso por isso. */
+  function carimbarFoto(file, pronto){
+    if (!window.URL || !URL.createObjectURL){ pronto(null); return; }
+    var url = null, img = new Image(), respondeu = false;
+    function responder(arq){
+      if (respondeu) return;
+      respondeu = true;
+      if (url) { try { URL.revokeObjectURL(url); } catch (e) {} }
+      pronto(arq);
+    }
+    img.onload = function(){
+      try {
+        var escala = Math.min(1, 1600 / Math.max(img.naturalWidth, img.naturalHeight));
+        var W = Math.max(1, Math.round(img.naturalWidth * escala));
+        var H = Math.max(1, Math.round(img.naturalHeight * escala));
+        var canvas = document.createElement("canvas");
+        canvas.width = W; canvas.height = H;
+        var ctx = canvas.getContext("2d");
+        ctx.drawImage(img, 0, 0, W, H);
+
+        var fonte1 = Math.max(26, Math.round(W * 0.042));
+        var fonte2 = Math.max(22, Math.round(W * 0.036));
+        var pad = Math.max(18, Math.round(W * 0.035));
+        var linhas = [];
+        if (gps.status === "ok"){
+          linhas.push({ texto:"Localização GPS: " + textoCoordenadas(gps),
+            peso:"900", tamanho:fonte1, cor:"#ffffff" });
+          if (gps.endereco)
+            linhas.push({ texto:gps.endereco,
+              peso:"700", tamanho:fonte2, cor:"#bcd3ea" });
+        } else {
+          linhas.push({ texto:"Localização GPS: não capturada",
+            peso:"900", tamanho:fonte1, cor:"#ffb37a" });
+        }
+        linhas.push({ texto:carimboQuando(estado.fotoCarimbo),
+          peso:"800", tamanho:fonte2, cor:"#ffd9b3" });
+        linhas.push({ texto:rotuloCarimbo(),
+          peso:"700", tamanho:fonte2, cor:"#ffffff" });
+        var alturas = [], faixa = pad * 2, i;
+        for (i = 0; i < linhas.length; i++) alturas.push(linhas[i].tamanho);
+        for (i = 0; i < alturas.length; i++) faixa += Math.round(alturas[i] * 1.3);
+        var topo = H - faixa;
+        ctx.fillStyle = "rgba(7,28,51,0.85)";
+        ctx.fillRect(0, topo, W, faixa);
+        ctx.fillStyle = "#f97316";
+        ctx.fillRect(0, topo, W, Math.max(6, Math.round(H * 0.007)));
+
+        ctx.textBaseline = "top";
+        var y = topo + pad;
+        for (i = 0; i < linhas.length; i++){
+          /* Encolhe a letra antes de cortar: coordenada não pode sumir. */
+          var tamanho = linhas[i].tamanho, maximo = W - pad * 2;
+          ctx.font = linhas[i].peso + " " + tamanho + "px system-ui, Arial, sans-serif";
+          while (tamanho > 20 && ctx.measureText(linhas[i].texto).width > maximo){
+            tamanho -= 2;
+            ctx.font = linhas[i].peso + " " + tamanho + "px system-ui, Arial, sans-serif";
+          }
+          ctx.fillStyle = linhas[i].cor;
+          var texto = linhas[i].texto;
+          while (texto.length > 4 && ctx.measureText(texto).width > maximo)
+            texto = texto.slice(0, -2).replace(/\s+$/, "") + "…";
+          ctx.fillText(texto, pad, y);
+          y += Math.round(alturas[i] * 1.3);
+        }
+        if (!canvas.toBlob){ responder(null); return; }
+        canvas.toBlob(function(blob){
+          responder(blob ? { blob:blob, ext:"jpg", tipo:"image/jpeg" } : null);
+        }, "image/jpeg", 0.85);
+      } catch (e) { responder(null); }
+    };
+    img.onerror = function(){ responder(null); };
+    try { url = URL.createObjectURL(file); img.src = url; }
+    catch (e) { responder(null); }
+  }
+
+  function prepararArquivoFoto(file, pronto){
+    if (estado.fotoBlob){
+      estado.fotoCarimbada = true;
+      pronto({ blob:estado.fotoBlob, ext:"jpg", tipo:"image/jpeg" });
+      return;
+    }
+    var ext = "jpg", partes = file.name ? file.name.split(".") : [];
+    if (partes.length > 1)
+      ext = partes[partes.length - 1].toLowerCase().replace(/[^a-z0-9]/g, "") || "jpg";
+    var original = { blob:file, ext:ext, tipo:file.type || "image/jpeg" };
+    carimbarComGPS(file, function(arq){
+      if (arq){ estado.fotoBlob = arq.blob; estado.fotoCarimbada = true; }
+      else estado.fotoCarimbada = false;
+      pronto(arq || original);
+    });
+  }
+
+  function enviarFoto(pronto){
+    if (!estado.fotoFile){ pronto(true, null); return; }
+    if (estado.fotoPath){ pronto(true, estado.fotoPath); return; }
+    prepararArquivoFoto(estado.fotoFile, function(arq){
+      var path = caminhoFoto(arq.ext);
+      requisicao("POST", SUPABASE_URL + "/storage/v1/object/fotos/" + path,
+        arq.blob, arq.tipo, { "x-upsert":"false" }, function(ok){
+          if (ok) estado.fotoPath = path;
+          pronto(ok, ok ? path : null);
+        });
+    });
+  }
+
+  function dadosLancamento(fotoPath){
+    var a = agora(), obs, base = {
+      nome: estado.nome,
+      foto_url: fotoPath ? "fotos/" + fotoPath : null,
+      obra: "Obra Rodelas",
+      data_hora: new Date().toISOString()
+    };
+    if (estado.tipo === "outros"){
+      /* Bico: metragem guarda o valor combinado; Pix e dia de
+         pagamento vão na observação. Diária/produção nunca têm valor. */
+      var pag = diaPagamento();
+      obs = ["Obra Rodelas", a.data + " às " + a.hora, estado.nome, "Outros / Bicos",
+             "Valor combinado: " + fmtMoeda(estado.valor)];
+      if (estado.pix) obs.push("Pix: " + estado.pix);
+      if (estado.detalhe) obs.push("Detalhe: " + estado.detalhe);
+      obs.push("Pagamento: dia " + pag.dia + " (" + pag.data + ")");
+      obs.push(estado.foto
+        ? (estado.fotoCarimbada
+            ? "Foto anexada no sistema com carimbo de localização GPS, data e hora"
+            : "Foto anexada no sistema SEM carimbo: não deu para gravar localização e hora neste aparelho")
+        : "Foto/comprovante: não tirada");
+      if (estado.foto) obs.push(obsGPS());
+      base.tipo = "Outros";
+      base.presenca = null;
+      base.servico = "Outros / Bicos" + (estado.detalhe ? " — " + estado.detalhe : "");
+      base.metragem = estado.valor;
+      base.observacao = obs.join(" | ");
+      return base;
+    }
+    obs = ["Obra Rodelas", a.data + " às " + a.hora, estado.nome,
+           categoriaLabel(estado.categoria)];
+    if (estado.tipo === "diaria") obs.push("Diária", estado.veio ? "Veio" : "Faltou");
+    else obs.push("Produção", estado.servico.nome,
+                  fmtMetragem(estado.metragem) + " " + estado.servico.unidade);
+    obs.push(estado.foto
+      ? (estado.fotoCarimbada
+          ? "Foto anexada no sistema com carimbo de localização GPS, data e hora"
+          : "Foto anexada no sistema SEM carimbo: não deu para gravar localização e hora neste aparelho")
+      : "Foto: não tirada");
+    if (estado.foto) obs.push(obsGPS());
+    base.tipo = estado.tipo === "diaria" ? "Diária" : "Produção";
+    base.presenca = estado.tipo === "diaria" ? (estado.veio ? "Veio" : "Faltou") : null;
+    base.servico = categoriaLabel(estado.categoria)
+      + (estado.tipo === "producao" ? " — " + estado.servico.nome : "");
+    base.metragem = estado.tipo === "producao" ? estado.metragem : null;
+    base.observacao = obs.join(" | ");
+    return base;
+  }
+
+  function prepararEnvio(){
+    var a = agora(), rows, html = "", i;
+    if (estado.tipo === "outros"){
+      var pag = diaPagamento();
+      rows = [
+        ["Item", estado.nome],
+        ["Tipo", "Outros / Bicos"],
+        ["Valor combinado", fmtMoeda(estado.valor)],
+        ["Pix", estado.pix || "Não informado"],
+        ["Pagamento", "Dia " + pag.dia + " (" + pag.data + ")"]
+      ];
+      if (estado.detalhe) rows.push(["Detalhe", estado.detalhe]);
+    } else {
+      rows = [
+        ["Nome", estado.nome],
+        ["Função", categoriaLabel(estado.categoria)],
+        ["Tipo", formaLabel(estado.tipo)]
+      ];
+      if (estado.tipo === "diaria")
+        rows.push(["Situação", estado.veio ? "Veio hoje" : "Faltou hoje"]);
+      else {
+        rows.push(["Serviço", estado.servico.nome]);
+        rows.push(["Metragem", fmtMetragem(estado.metragem) + " " + estado.servico.unidade]);
+      }
+    }
+    rows.push(["Foto", estado.foto
+      ? (estado.fotoCarimbada === false
+          ? "Tirada ✓ (sem carimbo neste aparelho)"
+          : (estado.fotoGPS
+              ? "Tirada ✓ GPS, data e hora na foto"
+              : "Tirada ✓ data e hora na foto (GPS não capturado)"))
+      : (estado.veio === false ? "Não precisa" : "Não tirada")]);
+    rows.push(["Obra", "Rodelas"]);
+    if (estado.foto){
+      var gResumo = estado.fotoCarimbada ? estado.gpsFoto
+                  : (gps.status === "ok" ? gps : null);
+      rows.push(["Localização GPS", gResumo
+        ? (gResumo.endereco ? gResumo.endereco + " · " : "")
+          + textoCoordenadas(gResumo)
+        : "Não capturada"]);
+    }
+    rows.push(["Data e hora", a.data + " às " + a.hora]);
+    for (i = 0; i < rows.length; i++)
+      html += '<div class="row"><span class="k">' + esc(rows[i][0])
+        + '</span><span class="v">' + esc(rows[i][1]) + "</span></div>";
+    $("resumo").innerHTML = html;
+    $("enviarTitulo").textContent = "Confira e envie";
+    $("enviarSub").textContent = "Se estiver tudo certo, toque em Enviar. A foto vai anexada junto no sistema.";
+    $("enviarBox").hidden = false;
+    $("enviadoBox").hidden = true;
+    $("enviarErro").classList.remove("show");
+    $("btn-enviar").disabled = false;
+    $("enviarTxt").textContent = "Enviar";
+    irPara("step-enviar");
+  }
+
+  function registrarLancado(){
+    var detalhe, existente, html = "", i;
+    if (estado.tipo === "outros") detalhe = "Outros / Bicos · " + fmtMoeda(estado.valor);
+    else if (estado.tipo === "diaria")
+      detalhe = "Diária · " + categoriaLabel(estado.categoria)
+        + " · " + (estado.veio ? "veio" : "faltou");
+    else detalhe = "Produção · " + categoriaLabel(estado.categoria) + " · "
+      + estado.servico.nome + " · " + fmtMetragem(estado.metragem)
+      + " " + estado.servico.unidade;
+    existente = jaLancado(estado.nome, estado.tipo);
+    if (existente) existente.detalhe = detalhe;
+    else lancados.push({ nome:estado.nome, tipo:estado.tipo, detalhe:detalhe });
+    $("feitosBox").hidden = lancados.length === 0;
+    for (i = 0; i < lancados.length; i++)
+      html += '<li><span class="check"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>'
+        + esc(lancados[i].nome) + "<small>" + esc(lancados[i].detalhe) + "</small></li>";
+    $("feitosList").innerHTML = html;
+  }
+
+  function reiniciar(){
+    estado = novoEstado();
+    $("metragemInput").value = "";
+    try { $("fotoInput").value = ""; } catch (e) {}
+    irPara("step-tipo");
+  }
+
+  /* ---------- Criar / excluir ---------- */
+  function abrirCriar(){ estado.modo = "criar"; irPara("step-criar"); }
+  function abrirCriarOutros(){
+    estado.modo = "criar-outros";
+    $("novoOutrosInput").value = "";
+    $("novoOutrosErro").classList.remove("show");
+    irPara("step-criar-outros");
+    focar("novoOutrosInput");
+  }
+  function nomeJaExiste(nome){
+    var alvo = trim(nome).toLowerCase(), i;
+    for (i = 0; i < PESSOAS.length; i++)
+      if (trim(PESSOAS[i].nome).toLowerCase() === alvo) return true;
+    return false;
+  }
+  function outrosJaExiste(desc){
+    var alvo = trim(desc).toLowerCase(), i;
+    for (i = 0; i < OUTROS.length; i++)
+      if (trim(OUTROS[i]).toLowerCase() === alvo) return true;
+    return false;
+  }
+
+  /* Cadastro e exclusão também vão para a folha_ponto, para o
+     escritório saber quem entrou, quem saiu e que bico foi criado. */
+  function tentarEnviarCadastro(acao, nome, categoria, forma, erroId, retryId){
+    var a = agora();
+    var rotulo = categoria === "outros" ? "Outros / Bicos"
+      : categoriaLabel(categoria) + " — " + formaLabel(forma);
+    estado.pendente = { acao:acao, nome:nome, categoria:categoria, forma:forma,
+                        erroId:erroId, retryId:retryId };
+    $(erroId).classList.remove("show");
+    $(retryId).hidden = true;
+    enviarLinha({
+      tipo: acao === "cadastro"
+        ? (categoria === "outros" ? "Cadastro em Outros" : "Cadastro de pessoa")
+        : (categoria === "outros" ? "Exclusão em Outros" : "Exclusão de pessoa"),
+      nome: nome,
+      presenca: null,
+      servico: rotulo,
+      metragem: null,
+      observacao: ["Obra Rodelas", a.data + " às " + a.hora, nome,
+                   acao === "cadastro" ? "Cadastro" : "Exclusão", rotulo].join(" | "),
+      foto_url: null,
+      obra: "Obra Rodelas",
+      data_hora: new Date().toISOString()
+    }, function(ok){
+      if (ok) estado.pendente = null;
+      else { $(erroId).classList.add("show"); $(retryId).hidden = false; }
+    });
+  }
+
+  function concluirCadastro(forma){
+    estado.novaForma = forma;
+    PESSOAS.push({ nome:estado.novoNome, categoria:estado.novaCategoria, forma:forma });
+    salvarEquipe();
+    $("criarProntoTxt").textContent = estado.novoNome + " entrou como "
+      + categoriaLabel(estado.novaCategoria).toLowerCase()
+      + " na lista de " + formaLabel(forma).toLowerCase() + ".";
+    irPara("step-criar-pronto");
+    tentarEnviarCadastro("cadastro", estado.novoNome, estado.novaCategoria, forma,
+                         "criarEnvioErro", "btn-criar-retry");
+    toast(estado.novoNome + " adicionado!");
+  }
+  function concluirCadastroOutros(){
+    OUTROS.push(estado.novoOutros);
+    salvarEquipe();
+    $("criarOutrosProntoTxt").textContent =
+      estado.novoOutros + " entrou na lista de Outros / Bicos.";
+    irPara("step-criar-outros-pronto");
+    tentarEnviarCadastro("cadastro", estado.novoOutros, "outros", null,
+                         "criarOutrosEnvioErro", "btn-criar-outros-retry");
+    toast(estado.novoOutros + " adicionado!");
+  }
+
+  function montarExcluirNomes(){
+    var cat = estado.excluirCategoria, html = "", i, p, achou = false;
+    $("excluirNomeTitulo").textContent = cat === "outros"
+      ? "Qual item saiu?" : "Qual " + CATEGORIAS[cat].label.toLowerCase() + " saiu?";
+    if (cat === "outros"){
+      for (i = 0; i < OUTROS.length; i++){
+        achou = true;
+        html += linhaExcluir(OUTROS[i], "Outros / Bicos", null);
+      }
+    } else {
+      for (i = 0; i < PESSOAS.length; i++){
+        p = PESSOAS[i];
+        if (p.categoria !== cat) continue;
+        achou = true;
+        html += linhaExcluir(p.nome,
+          categoriaLabel(p.categoria) + " · " + formaLabel(p.forma), p.forma);
+      }
+    }
+    $("excluirList").innerHTML = achou ? html
+      : '<div class="empty-box">Nada nesta lista.</div>';
+  }
+  function linhaExcluir(nome, meta, forma){
+    return '<div class="person-row"><span class="pname">' + esc(nome)
+      + '<span class="pmeta">' + esc(meta) + "</span></span>"
+      + '<button type="button" class="trash-btn" data-action="excluir-nome" data-nome="'
+      + esc(nome) + '"' + (forma ? ' data-forma="' + esc(forma) + '"' : "") + ">"
+      + '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"/><path d="M8 6V4a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/></svg>'
+      + "Excluir</button></div>";
+  }
+  function concluirExclusao(){
+    var cat = estado.excluirCategoria, nome = estado.excluirNome, i;
+    if (cat === "outros"){
+      i = OUTROS.indexOf(nome);
+      if (i > -1) OUTROS.splice(i, 1);
+    } else {
+      for (i = PESSOAS.length - 1; i >= 0; i--)
+        if (PESSOAS[i].nome === nome && PESSOAS[i].categoria === cat)
+          PESSOAS.splice(i, 1);
+    }
+    salvarEquipe();
+    $("excluirProntoTxt").textContent = nome + " saiu da lista de "
+      + (cat === "outros" ? "Outros / Bicos." : CATEGORIAS[cat].plural + ".");
+    irPara("step-excluir-pronto");
+    tentarEnviarCadastro("exclusao", nome, cat, estado.excluirForma,
+                         "excluirEnvioErro", "btn-excluir-retry");
+    toast(nome + " excluído.");
+  }
+
+  /* ---------- Cliques: um ouvinte só, para todos os botões ---------- */
+  function acaoDoClique(alvo){
+    var el = alvo;
+    while (el && el !== document){
+      if (el.getAttribute && el.getAttribute("data-action")) return el;
+      el = el.parentNode;
+    }
+    return null;
+  }
+
+  document.addEventListener("click", function(ev){
+    var el = acaoDoClique(ev.target);
+    if (!el || el.disabled) return;
+    var acao = el.getAttribute("data-action");
+
+    if (acao === "back"){
+      var destino = el.getAttribute("data-target");
+      if (destino === "step-tipo"){ estado.modo = "lancar"; estado.tipo = null; }
+      irPara(destino);
+    }
+    else if (acao === "presenca"){
+      estado.modo = "lancar"; estado.tipo = "diaria";
+      montarNomes(); irPara("step-nome");
+    }
+    else if (acao === "producao"){
+      estado.modo = "lancar"; estado.tipo = "producao";
+      montarNomes(); irPara("step-nome");
+    }
+    else if (acao === "outros"){
+      estado.modo = "lancar"; estado.tipo = "outros";
+      montarOutros(); irPara("step-outros");
+    }
+    else if (acao === "nome"){
+      estado.nome = el.getAttribute("data-nome");
+      estado.categoria = el.getAttribute("data-cat");
+      if (estado.tipo === "diaria"){
+        $("veioTitulo").textContent = estado.nome + " veio hoje?";
+        irPara("step-veio");
+      } else {
+        $("servicoTitulo").textContent = "Qual serviço " + estado.nome + " fez?";
+        montarServicos();
+        irPara("step-servico");
+      }
+    }
+    else if (acao === "veio"){ estado.veio = true; prepararFoto(); }
+    else if (acao === "faltou"){
+      estado.veio = false; estado.foto = false;
+      estado.fotoFile = null; estado.fotoPath = null;
+      estado.fotoBlob = null; estado.fotoCarimbo = null;
+      estado.fotoCarimbada = null;
+      prepararEnvio();
+    }
+    else if (acao === "servico"){
+      estado.servico = servicosAtuais()[Number(el.getAttribute("data-indice"))];
+      $("metragemTitulo").textContent =
+        estado.servico.nome + ": quanto " + estado.nome + " fez?";
+      $("metragemSub").textContent = estado.servico.dica;
+      $("metragemUnit").textContent = estado.servico.unidade;
+      $("metragemHint").textContent = estado.servico.exemplo;
+      $("metragemErro").classList.remove("show");
+      irPara("step-metragem");
+      focar("metragemInput");
+    }
+    else if (acao === "metragem-continuar"){
+      var brutoM = trim($("metragemInput").value).replace(/\s/g, "").replace(",", ".");
+      var numM = parseFloat(brutoM);
+      if (!brutoM || isNaN(numM) || numM <= 0){
+        $("metragemErro").classList.add("show");
+        focar("metragemInput");
+        return;
+      }
+      estado.metragem = brutoM;
+      prepararFoto();
+    }
+    else if (acao === "outros-item"){
+      estado.nome = el.getAttribute("data-nome");
+      estado.categoria = "outros";
+      prepararValor();
+    }
+    else if (acao === "valor-continuar"){
+      var brutoV = trim($("valorInput").value).replace(/R\$/gi, "").replace(/\s/g, "");
+      if (brutoV.indexOf(",") > -1)
+        brutoV = brutoV.replace(/\./g, "").replace(",", ".");
+      var numV = parseFloat(brutoV);
+      if (!brutoV || isNaN(numV) || numV <= 0){
+        $("valorErro").classList.add("show");
+        focar("valorInput");
+        return;
+      }
+      $("valorErro").classList.remove("show");
+      estado.valor = numV.toFixed(2);
+      estado.pix = trim($("pixInput").value).replace(/\s+/g, " ");
+      estado.detalhe = trim($("detalheInput").value).replace(/\s+/g, " ");
+      prepararFoto();
+    }
+    else if (acao === "gps-retry"){ iniciarGPS(true); }
+    else if (acao === "foto-ok"){ prepararEnvio(); }
+    else if (acao === "sem-foto"){
+      estado.foto = false; estado.fotoFile = null; estado.fotoPath = null;
+      estado.fotoBlob = null; estado.fotoCarimbo = null;
+      estado.fotoCarimbada = null;
+      prepararEnvio();
+    }
+    else if (acao === "foto-back"){
+      if (estado.tipo === "diaria") irPara("step-veio");
+      else if (estado.tipo === "outros") irPara("step-outros-valor");
+      else irPara("step-metragem");
+    }
+    else if (acao === "enviar-back"){
+      if (estado.tipo === "diaria" && estado.veio === false) irPara("step-veio");
+      else irPara("step-foto");
+    }
+    else if (acao === "enviar"){
+      if (estado.enviando) return;
+      estado.enviando = true;
+      el.disabled = true;
+      $("enviarTxt").textContent = "Enviando...";
+      $("enviarErro").classList.remove("show");
+      enviarFoto(function(fotoOk, fotoPath){
+        if (!fotoOk){
+          estado.enviando = false;
+          el.disabled = false;
+          $("enviarTxt").textContent = "Enviar";
+          $("enviarErro").classList.add("show");
+          return;
+        }
+        enviarLinha(dadosLancamento(fotoPath), function(ok){
+          estado.enviando = false;
+          if (ok){
+            registrarLancado();
+            $("enviarBox").hidden = true;
+            $("enviadoBox").hidden = false;
+            $("enviarTitulo").textContent = "Pronto!";
+            $("enviarSub").textContent = "Pode lançar outra pessoa ou bico.";
+            try { window.scrollTo(0, 0); } catch (e) {}
+            toast("Enviado e anexado no sistema!");
+          } else {
+            el.disabled = false;
+            $("enviarTxt").textContent = "Enviar";
+            $("enviarErro").classList.add("show");
+          }
+        });
+      });
+    }
+    else if (acao === "outro-inicio"){
+      if (!$("enviadoBox").hidden) registrarLancado();
+      reiniciar();
+    }
+    else if (acao === "instalar"){ estado.modo = "instalar"; irPara("step-instalar"); }
+    else if (acao === "instalar-agora"){
+      if (instalarPrompt){
+        instalarPrompt["prompt"](); /* convite de instalação do Chrome, não é diálogo */
+        if (instalarPrompt.userChoice)
+          instalarPrompt.userChoice.then(function(){ instalarPrompt = null; });
+      }
+    }
+    else if (acao === "criar"){ abrirCriar(); }
+    else if (acao === "criar-adicionar"){
+      estado.modo = "criar"; irPara("step-criar-categoria");
+    }
+    else if (acao === "criar-outros"){ abrirCriarOutros(); }
+    else if (acao === "criar-excluir"){
+      estado.modo = "excluir"; irPara("step-excluir-tipo");
+    }
+    else if (acao === "nova-cat"){
+      estado.novaCategoria = el.getAttribute("data-cat");
+      $("criarNomeTitulo").textContent =
+        "Qual é o nome " + CATEGORIAS[estado.novaCategoria].nomeDe + "?";
+      $("novoNomeInput").value = "";
+      $("novoNomeErro").classList.remove("show");
+      irPara("step-criar-nome");
+      focar("novoNomeInput");
+    }
+    else if (acao === "novo-continuar"){
+      var nome = trim($("novoNomeInput").value).replace(/\s+/g, " ");
+      var erro = $("novoNomeErro");
+      if (!nome){
+        erro.textContent = "Digite o nome para continuar.";
+        erro.classList.add("show"); focar("novoNomeInput"); return;
+      }
+      if (nomeJaExiste(nome)){
+        erro.textContent = nome + " já está na lista da obra.";
+        erro.classList.add("show"); focar("novoNomeInput"); return;
+      }
+      erro.classList.remove("show");
+      estado.novoNome = nome;
+      $("criarFormaTitulo").textContent = nome + ": diária ou produção?";
+      irPara("step-criar-forma");
+    }
+    else if (acao === "nova-diaria"){ concluirCadastro("diaria"); }
+    else if (acao === "nova-producao"){ concluirCadastro("producao"); }
+    else if (acao === "lancar-novo"){
+      estado.modo = "lancar";
+      estado.tipo = estado.novaForma;
+      montarNomes();
+      irPara("step-nome");
+    }
+    else if (acao === "criar-outros-back"){
+      if (estado.tipo === "outros"){
+        estado.modo = "lancar"; montarOutros(); irPara("step-outros");
+      } else { estado.modo = "criar"; irPara("step-criar"); }
+    }
+    else if (acao === "novo-outros-continuar"){
+      var desc = trim($("novoOutrosInput").value).replace(/\s+/g, " ");
+      var erroO = $("novoOutrosErro");
+      if (!desc){
+        erroO.textContent = "Escreva o que é para continuar.";
+        erroO.classList.add("show"); focar("novoOutrosInput"); return;
+      }
+      if (outrosJaExiste(desc)){
+        erroO.textContent = desc + " já está na lista de Outros.";
+        erroO.classList.add("show"); focar("novoOutrosInput"); return;
+      }
+      erroO.classList.remove("show");
+      estado.novoOutros = desc;
+      concluirCadastroOutros();
+    }
+    else if (acao === "lancar-novo-outros"){
+      estado.modo = "lancar";
+      estado.tipo = "outros";
+      estado.nome = estado.novoOutros;
+      estado.categoria = "outros";
+      prepararValor();
+    }
+    else if (acao === "criar-outros-outro"){ abrirCriarOutros(); }
+    else if (acao === "excluir-cat"){
+      estado.excluirCategoria = el.getAttribute("data-cat");
+      montarExcluirNomes();
+      irPara("step-excluir-nome");
+    }
+    else if (acao === "excluir-nome"){
+      estado.excluirNome = el.getAttribute("data-nome");
+      estado.excluirForma = el.getAttribute("data-forma");
+      $("excluirConfirmTitulo").textContent =
+        "Excluir " + estado.excluirNome + " da lista?";
+      irPara("step-excluir-confirm");
+    }
+    else if (acao === "excluir-sim"){ concluirExclusao(); }
+    else if (acao === "excluir-outra"){
+      estado.modo = "excluir"; irPara("step-excluir-tipo");
+    }
+    else if (acao === "retry"){
+      var p = estado.pendente;
+      if (p) tentarEnviarCadastro(p.acao, p.nome, p.categoria, p.forma,
+                                   p.erroId, p.retryId);
+    }
+  });
+
+  /* Enter nos campos e foto tirada */
+  function aoEnter(id, acao){
+    $(id).addEventListener("keydown", function(ev){
+      if (ev.key === "Enter" || ev.keyCode === 13){
+        ev.preventDefault();
+        var botoes = document.querySelectorAll('[data-action="' + acao + '"]'), i;
+        for (i = 0; i < botoes.length; i++)
+          if (botoes[i].offsetParent !== null){ botoes[i].click(); return; }
+      }
+    });
+  }
+  aoEnter("metragemInput", "metragem-continuar");
+  aoEnter("valorInput", "valor-continuar");
+  aoEnter("novoNomeInput", "novo-continuar");
+  aoEnter("novoOutrosInput", "novo-outros-continuar");
+  $("metragemInput").addEventListener("input", function(){
+    $("metragemErro").classList.remove("show");
+  });
+  $("valorInput").addEventListener("input", function(){
+    $("valorErro").classList.remove("show");
+  });
+  $("novoNomeInput").addEventListener("input", function(){
+    $("novoNomeErro").classList.remove("show");
+  });
+  $("novoOutrosInput").addEventListener("input", function(){
+    $("novoOutrosErro").classList.remove("show");
+  });
+
+  function mostrarFoto(src){
+    $("fotoPreview").src = src;
+    $("fotoVazia").hidden = true;
+    $("fotoPronta").hidden = false;
+  }
+  /* Carimba já na tela, esperando o GPS terminar: o encarregado vê
+     localização, data e hora na foto antes de enviar, e é essa foto
+     carimbada que sobe ao sistema. O continuar espera o carimbo. */
+  function carimbarAtual(f){
+    estado.carimbando = true;
+    $("btn-foto-ok").disabled = true;
+    $("fotoOkTxt").textContent = gps.status === "buscando"
+      ? "Aguardando localização GPS…" : "Gravando localização na foto…";
+    carimbarComGPS(f, function(arq){
+      if (estado.fotoFile !== f) return;
+      estado.carimbando = false;
+      $("btn-foto-ok").disabled = false;
+      $("fotoOkTxt").textContent = "Foto boa, continuar";
+      if (arq){
+        estado.fotoBlob = arq.blob;
+        estado.fotoPath = null;
+        estado.fotoCarimbada = true;
+        if (window.URL && URL.createObjectURL){
+          try { mostrarFoto(URL.createObjectURL(arq.blob)); } catch (e) {}
+        }
+        if (!estado.fotoGPS)
+          toast("Foto gravada sem localização GPS. Ligue o GPS e toque em Tentar de novo.");
+      } else {
+        estado.fotoCarimbada = false;
+        toast("Foto tirada, mas não deu para gravar localização e hora nela.");
+      }
+    });
+  }
+
+  $("fotoInput").addEventListener("change", function(){
+    var f = this.files && this.files[0];
+    if (!f) return;
+    estado.foto = true;
+    estado.fotoFile = f;
+    estado.fotoPath = null;
+    estado.fotoBlob = null;
+    estado.fotoCarimbo = new Date();
+    estado.fotoCarimbada = null;
+    estado.fotoGPS = false;
+    estado.gpsFoto = null;
+    if (gps.status === "parado") iniciarGPS(false);
+    carimbarAtual(f);
+    if (window.URL && URL.createObjectURL){
+      try { mostrarFoto(URL.createObjectURL(f)); return; } catch (e) {}
+    }
+    try {
+      var leitor = new FileReader();
+      leitor.onload = function(){ mostrarFoto(leitor.result); };
+      leitor.onerror = function(){ mostrarFoto(""); };
+      leitor.readAsDataURL(f);
+    } catch (e) { mostrarFoto(""); }
+  });
+
+  /* Virar aplicativo: quando o Chrome oferece instalar, mostra o botão
+     direto; se já está aberto pelo ícone, esconde o convite. */
+  var instalarPrompt = null;
+  window.addEventListener("beforeinstallprompt", function(ev){
+    ev.preventDefault();
+    instalarPrompt = ev;
+    $("btn-instalar-agora").hidden = false;
+  });
+  window.addEventListener("appinstalled", function(){
+    instalarPrompt = null;
+    $("btn-instalar-agora").hidden = true;
+    $("btn-instalar").hidden = true;
+    toast("Aplicativo Folha Rodelas instalado!");
+  });
+  try {
+    if ((window.matchMedia && window.matchMedia("(display-mode: standalone)").matches)
+        || window.navigator.standalone)
+      $("btn-instalar").hidden = true;
+  } catch (e) {}
+
+  irPara("step-tipo");
+})();
+</script>
+</body>
+</html>
